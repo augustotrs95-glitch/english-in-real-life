@@ -1,5 +1,5 @@
 # DIRL — Registro integral da reconstrução universitária
-V5.8.11 — 18/12/2026. Inventário editorial, não auditoria acadêmica formal.
+V5.8.12 — 18/12/2026. Inventário editorial, não auditoria acadêmica formal.
 
 A instrução de Augusto prevalece: reconstruir TODOS os módulos existentes, com teoria original de profundidade universitária até nível avançado/mestrado, sem limite artificial de palavras ou duração, priorizando texto antes de questões. Não exigir que ele selecione pequenos blocos. As 120 unidades antigas são material-base; nenhuma deve ser considerada concluída simplesmente pelo número de módulos. A coluna manuscrito ampliado indica trabalho iniciado, não equivalência a tratado publicado. Não declarar revisão independente sem revisão qualificada.
 
@@ -40,18 +40,18 @@ Trabalhar as disciplinas em paralelo e acompanhar dependências. Para cada unida
 | c08 | Clinical English | Australian health system and scope | Manuscrito ampliado — em desenvolvimento | 567 | 4 |
 | c09 | Clinical English | Cultural safety and interpreters | Manuscrito ampliado — em desenvolvimento | 567 | 4 |
 | c10 | Clinical English | Explaining risk and uncertainty | Manuscrito ampliado — em desenvolvimento | 625 | 5 |
-| d01 | Dietetics | Nutrition care process | Material-base — reconstrução pendente | 0 | 0 |
+| d01 | Dietetics | Nutrition care process | Manuscrito ampliado — em desenvolvimento | 1034 | 7 |
 | d02 | Dietetics | Clinical calculations | Manuscrito ampliado — em desenvolvimento | 1004 | 5 |
 | d03 | Dietetics | Malnutrition and frailty | Manuscrito ampliado — em desenvolvimento | 969 | 5 |
-| d04 | Dietetics | Diabetes and glycaemic management | Material-base — reconstrução pendente | 0 | 0 |
-| d05 | Dietetics | Cardiovascular nutrition | Material-base — reconstrução pendente | 0 | 0 |
-| d06 | Dietetics | Chronic kidney disease | Material-base — reconstrução pendente | 0 | 0 |
+| d04 | Dietetics | Diabetes and glycaemic management | Manuscrito ampliado — em desenvolvimento | 1156 | 7 |
+| d05 | Dietetics | Cardiovascular nutrition | Manuscrito ampliado — em desenvolvimento | 979 | 7 |
+| d06 | Dietetics | Chronic kidney disease | Manuscrito ampliado — em desenvolvimento | 965 | 6 |
 | d07 | Dietetics | Gastrointestinal and coeliac care | Manuscrito ampliado — em desenvolvimento | 1202 | 6 |
-| d08 | Dietetics | Oncology and symptom management | Material-base — reconstrução pendente | 0 | 0 |
-| d09 | Dietetics | Paediatrics and maternal nutrition | Material-base — reconstrução pendente | 0 | 0 |
+| d08 | Dietetics | Oncology and symptom management | Manuscrito ampliado — em desenvolvimento | 953 | 6 |
+| d09 | Dietetics | Paediatrics and maternal nutrition | Manuscrito ampliado — em desenvolvimento | 1046 | 6 |
 | d10 | Dietetics | Enteral and parenteral nutrition | Manuscrito ampliado — em desenvolvimento | 1353 | 7 |
-| d11 | Dietetics | Dysphagia and aged care | Material-base — reconstrução pendente | 0 | 0 |
-| d12 | Dietetics | Eating disorders and weight-inclusive care | Material-base — reconstrução pendente | 0 | 0 |
+| d11 | Dietetics | Dysphagia and aged care | Manuscrito ampliado — em desenvolvimento | 981 | 7 |
+| d12 | Dietetics | Eating disorders and weight-inclusive care | Manuscrito ampliado — em desenvolvimento | 1001 | 7 |
 | a01 | Australian Practice | Dietary guidelines and food labelling | Material-base — reconstrução pendente | 0 | 0 |
 | a02 | Australian Practice | Food service and allergens | Material-base — reconstrução pendente | 0 | 0 |
 | a03 | Australian Practice | Public health and cultural safety | Material-base — reconstrução pendente | 0 | 0 |
@@ -138,7 +138,7 @@ Trabalhar as disciplinas em paralelo e acompanhar dependências. Para cada unida
 | a17 | Australian Practice | Food technology, sensory evaluation, packaging and shelf life | Material-base — reconstrução pendente | 0 | 0 |
 | a18 | Australian Practice | Institutional leadership, food systems, policy and health economics | Material-base — reconstrução pendente | 0 | 0 |
 
-V5.8.11 • 72006 palavras de teoria ampliada, 338 seções e 221 atividades resolvidas em 65 manuscritos. Restam 55 unidades sem manuscrito. Auditoria formal adiada até que a teoria esteja substancialmente mais desenvolvida.
+V5.8.12 • 80121 palavras de teoria ampliada, 391 seções e 261 atividades resolvidas em 73 manuscritos. Restam 47 unidades sem manuscrito. Auditoria formal adiada até que a teoria esteja substancialmente mais desenvolvida.
 
 - Da suspeita de doença celíaca à escolha do alimento — D07 D17 A15 D46
 - Da digestão à disponibilidade de vitaminas — D16 D68 D39 D63

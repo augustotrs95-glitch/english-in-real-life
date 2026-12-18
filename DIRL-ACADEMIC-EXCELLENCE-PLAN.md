@@ -62,3 +62,7 @@ Recovered the earlier 12-manuscript milestone within the 15 existing drafts. Add
 ## V5.8.11 • Inglês acadêmico e clínico
 
 Foram integrados os manuscritos i00–i15, c01, c03, c04 e c06–c10. São 13.611 palavras de teoria, 98 seções e 88 atividades comentadas novas, com cinco percursos, gráfico de duas séries e quatro roteiros de escuta por síntese de voz. O conjunto alcança 65 de 120 unidades com manuscrito em desenvolvimento. Prosseguir com as 55 unidades restantes de dietética antes da auditoria acadêmica. A contagem de palavras considera apenas o corpo das seções.
+
+## V5.8.12 • 18/12/2026 • Nutrição clínica e dietoterapia
+
+Integração de D01, D04, D05, D06, D08, D09, D11 e D12 em três percursos, com 8.115 palavras novas em 53 seções e 40 atividades comentadas, incluindo oito casos para defesa oral em inglês. Total de 73 unidades com manuscrito em desenvolvimento. Restam 47 de dietética e prática profissional. Manter a prioridade na teoria. Próximo bloco sugerido de fisiopatologia e condutas especializadas em D40, D42, D48, D53 e D54. Sem auditoria formal ou revisão clínica independente nesta etapa.
