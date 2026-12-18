@@ -1,5 +1,5 @@
 # DIRL — Registro integral da reconstrução universitária
-V5.8.10 — 18/12/2026. Inventário editorial, não auditoria acadêmica formal.
+V5.8.11 — 18/12/2026. Inventário editorial, não auditoria acadêmica formal.
 
 A instrução de Augusto prevalece: reconstruir TODOS os módulos existentes, com teoria original de profundidade universitária até nível avançado/mestrado, sem limite artificial de palavras ou duração, priorizando texto antes de questões. Não exigir que ele selecione pequenos blocos. As 120 unidades antigas são material-base; nenhuma deve ser considerada concluída simplesmente pelo número de módulos. A coluna manuscrito ampliado indica trabalho iniciado, não equivalência a tratado publicado. Não declarar revisão independente sem revisão qualificada.
 
@@ -17,29 +17,29 @@ Trabalhar as disciplinas em paralelo e acompanhar dependências. Para cada unida
 ## Inventário real (120 módulos)
 | ID | Track | Unidade | Estado | Palavras novas | Capítulos novos |
 |---|---|---|---|---:|---:|
-| i00 | IELTS | Grammar foundations: word classes | Material-base — reconstrução pendente | 0 | 0 |
-| i01 | IELTS | Subject–verb agreement | Material-base — reconstrução pendente | 0 | 0 |
-| i02 | IELTS | Countability and articles | Material-base — reconstrução pendente | 0 | 0 |
-| i03 | IELTS | Tenses and conditionals | Material-base — reconstrução pendente | 0 | 0 |
-| i04 | IELTS | Complex sentences and cohesion | Material-base — reconstrução pendente | 0 | 0 |
-| i05 | IELTS | Task 1: trends and overview | Material-base — reconstrução pendente | 0 | 0 |
-| i06 | IELTS | Task 2: argument and development | Material-base — reconstrução pendente | 0 | 0 |
-| i07 | IELTS | True, False, Not Given | Material-base — reconstrução pendente | 0 | 0 |
-| i08 | IELTS | Headings and inference | Material-base — reconstrução pendente | 0 | 0 |
-| i09 | IELTS | Details and corrections | Material-base — reconstrução pendente | 0 | 0 |
-| i10 | IELTS | Attitude and intention | Material-base — reconstrução pendente | 0 | 0 |
-| i11 | IELTS | Parts 1 and 2 | Material-base — reconstrução pendente | 0 | 0 |
-| i12 | IELTS | Part 3: abstract discussion | Material-base — reconstrução pendente | 0 | 0 |
-| c01 | Clinical English | Opening and consent | Material-base — reconstrução pendente | 0 | 0 |
+| i00 | IELTS | Grammar foundations: word classes | Manuscrito ampliado — em desenvolvimento | 600 | 4 |
+| i01 | IELTS | Subject–verb agreement | Manuscrito ampliado — em desenvolvimento | 550 | 4 |
+| i02 | IELTS | Countability and articles | Manuscrito ampliado — em desenvolvimento | 577 | 4 |
+| i03 | IELTS | Tenses and conditionals | Manuscrito ampliado — em desenvolvimento | 597 | 4 |
+| i04 | IELTS | Complex sentences and cohesion | Manuscrito ampliado — em desenvolvimento | 579 | 4 |
+| i05 | IELTS | Task 1: trends and overview | Manuscrito ampliado — em desenvolvimento | 732 | 5 |
+| i06 | IELTS | Task 2: argument and development | Manuscrito ampliado — em desenvolvimento | 803 | 5 |
+| i07 | IELTS | True, False, Not Given | Manuscrito ampliado — em desenvolvimento | 532 | 4 |
+| i08 | IELTS | Headings and inference | Manuscrito ampliado — em desenvolvimento | 568 | 3 |
+| i09 | IELTS | Details and corrections | Manuscrito ampliado — em desenvolvimento | 431 | 4 |
+| i10 | IELTS | Attitude and intention | Manuscrito ampliado — em desenvolvimento | 450 | 4 |
+| i11 | IELTS | Parts 1 and 2 | Manuscrito ampliado — em desenvolvimento | 548 | 4 |
+| i12 | IELTS | Part 3: abstract discussion | Manuscrito ampliado — em desenvolvimento | 523 | 4 |
+| c01 | Clinical English | Opening and consent | Manuscrito ampliado — em desenvolvimento | 552 | 4 |
 | c02 | Clinical English | Diet history and symptoms | Manuscrito ampliado — em desenvolvimento | 1656 | 6 |
-| c03 | Clinical English | Reflective listening and readiness | Material-base — reconstrução pendente | 0 | 0 |
-| c04 | Clinical English | Plain English and teach-back | Material-base — reconstrução pendente | 0 | 0 |
+| c03 | Clinical English | Reflective listening and readiness | Manuscrito ampliado — em desenvolvimento | 528 | 4 |
+| c04 | Clinical English | Plain English and teach-back | Manuscrito ampliado — em desenvolvimento | 516 | 4 |
 | c05 | Clinical English | ISBAR handover | Manuscrito ampliado — em desenvolvimento | 1229 | 6 |
-| c06 | Clinical English | Clinical records and referral | Material-base — reconstrução pendente | 0 | 0 |
-| c07 | Clinical English | Australian clinical vocabulary | Material-base — reconstrução pendente | 0 | 0 |
-| c08 | Clinical English | Australian health system and scope | Material-base — reconstrução pendente | 0 | 0 |
-| c09 | Clinical English | Cultural safety and interpreters | Material-base — reconstrução pendente | 0 | 0 |
-| c10 | Clinical English | Explaining risk and uncertainty | Material-base — reconstrução pendente | 0 | 0 |
+| c06 | Clinical English | Clinical records and referral | Manuscrito ampliado — em desenvolvimento | 582 | 4 |
+| c07 | Clinical English | Australian clinical vocabulary | Manuscrito ampliado — em desenvolvimento | 519 | 4 |
+| c08 | Clinical English | Australian health system and scope | Manuscrito ampliado — em desenvolvimento | 567 | 4 |
+| c09 | Clinical English | Cultural safety and interpreters | Manuscrito ampliado — em desenvolvimento | 567 | 4 |
+| c10 | Clinical English | Explaining risk and uncertainty | Manuscrito ampliado — em desenvolvimento | 625 | 5 |
 | d01 | Dietetics | Nutrition care process | Material-base — reconstrução pendente | 0 | 0 |
 | d02 | Dietetics | Clinical calculations | Manuscrito ampliado — em desenvolvimento | 1004 | 5 |
 | d03 | Dietetics | Malnutrition and frailty | Manuscrito ampliado — em desenvolvimento | 969 | 5 |
@@ -69,9 +69,9 @@ Trabalhar as disciplinas em paralelo e acompanhar dependências. Para cada unida
 | a05 | Australian Practice | Menu costing and quality improvement | Material-base — reconstrução pendente | 0 | 0 |
 | a06 | Australian Practice | Food security, policy and health promotion | Material-base — reconstrução pendente | 0 | 0 |
 | a07 | Australian Practice | Clinical governance and service management | Material-base — reconstrução pendente | 0 | 0 |
-| i13 | IELTS | Word forms, collocations and prepositions | Material-base — reconstrução pendente | 0 | 0 |
-| i14 | IELTS | Passive voice, modality and precision | Material-base — reconstrução pendente | 0 | 0 |
-| i15 | IELTS | Matching, completion and word limits | Material-base — reconstrução pendente | 0 | 0 |
+| i13 | IELTS | Word forms, collocations and prepositions | Manuscrito ampliado — em desenvolvimento | 538 | 4 |
+| i14 | IELTS | Passive voice, modality and precision | Manuscrito ampliado — em desenvolvimento | 563 | 4 |
+| i15 | IELTS | Matching, completion and word limits | Manuscrito ampliado — em desenvolvimento | 564 | 4 |
 | d23 | Dietetics | Maternal nutrition: preconception, pregnancy and lactation | Manuscrito ampliado — em desenvolvimento | 1221 | 4 |
 | d24 | Dietetics | Paediatric nutrition, feeding and growth trajectories | Material-base — reconstrução pendente | 0 | 0 |
 | d25 | Dietetics | Plant-based dietary patterns and nutrient bioavailability | Material-base — reconstrução pendente | 0 | 0 |
@@ -138,7 +138,7 @@ Trabalhar as disciplinas em paralelo e acompanhar dependências. Para cada unida
 | a17 | Australian Practice | Food technology, sensory evaluation, packaging and shelf life | Material-base — reconstrução pendente | 0 | 0 |
 | a18 | Australian Practice | Institutional leadership, food systems, policy and health economics | Material-base — reconstrução pendente | 0 | 0 |
 
-V5.8.10 • 58395 palavras de teoria ampliada, 240 seções e 133 atividades resolvidas em 41 manuscritos. Restam 79 unidades sem manuscrito. Auditoria formal adiada até que a teoria esteja substancialmente mais desenvolvida.
+V5.8.11 • 72006 palavras de teoria ampliada, 338 seções e 221 atividades resolvidas em 65 manuscritos. Restam 55 unidades sem manuscrito. Auditoria formal adiada até que a teoria esteja substancialmente mais desenvolvida.
 
 - Da suspeita de doença celíaca à escolha do alimento — D07 D17 A15 D46
 - Da digestão à disponibilidade de vitaminas — D16 D68 D39 D63

@@ -58,3 +58,7 @@ Recovered the earlier 12-manuscript milestone within the 15 existing drafts. Add
 
 ## V5.8.10 — 18/12/2026
 20 new manuscripts in five linked study sequences, 22532 words of theory, 115 sections, 65 worked exercises. Continue with large cross-disciplinary teaching blocks until the remaining 79 units have substantive teaching manuscripts. No formal audit yet. Existing question bank and storage unchanged.
+
+## V5.8.11 • Inglês acadêmico e clínico
+
+Foram integrados os manuscritos i00–i15, c01, c03, c04 e c06–c10. São 13.611 palavras de teoria, 98 seções e 88 atividades comentadas novas, com cinco percursos, gráfico de duas séries e quatro roteiros de escuta por síntese de voz. O conjunto alcança 65 de 120 unidades com manuscrito em desenvolvimento. Prosseguir com as 55 unidades restantes de dietética antes da auditoria acadêmica. A contagem de palavras considera apenas o corpo das seções.
