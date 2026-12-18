@@ -1,5 +1,5 @@
 # DIRL — Registro integral da reconstrução universitária
-V5.8.9 — 18/12/2026. Inventário editorial, não auditoria acadêmica formal.
+V5.8.10 — 18/12/2026. Inventário editorial, não auditoria acadêmica formal.
 
 A instrução de Augusto prevalece: reconstruir TODOS os módulos existentes, com teoria original de profundidade universitária até nível avançado/mestrado, sem limite artificial de palavras ou duração, priorizando texto antes de questões. Não exigir que ele selecione pequenos blocos. As 120 unidades antigas são material-base; nenhuma deve ser considerada concluída simplesmente pelo número de módulos. A coluna manuscrito ampliado indica trabalho iniciado, não equivalência a tratado publicado. Não declarar revisão independente sem revisão qualificada.
 
@@ -34,22 +34,22 @@ Trabalhar as disciplinas em paralelo e acompanhar dependências. Para cada unida
 | c02 | Clinical English | Diet history and symptoms | Manuscrito ampliado — em desenvolvimento | 1656 | 6 |
 | c03 | Clinical English | Reflective listening and readiness | Material-base — reconstrução pendente | 0 | 0 |
 | c04 | Clinical English | Plain English and teach-back | Material-base — reconstrução pendente | 0 | 0 |
-| c05 | Clinical English | ISBAR handover | Material-base — reconstrução pendente | 0 | 0 |
+| c05 | Clinical English | ISBAR handover | Manuscrito ampliado — em desenvolvimento | 1229 | 6 |
 | c06 | Clinical English | Clinical records and referral | Material-base — reconstrução pendente | 0 | 0 |
 | c07 | Clinical English | Australian clinical vocabulary | Material-base — reconstrução pendente | 0 | 0 |
 | c08 | Clinical English | Australian health system and scope | Material-base — reconstrução pendente | 0 | 0 |
 | c09 | Clinical English | Cultural safety and interpreters | Material-base — reconstrução pendente | 0 | 0 |
 | c10 | Clinical English | Explaining risk and uncertainty | Material-base — reconstrução pendente | 0 | 0 |
 | d01 | Dietetics | Nutrition care process | Material-base — reconstrução pendente | 0 | 0 |
-| d02 | Dietetics | Clinical calculations | Material-base — reconstrução pendente | 0 | 0 |
-| d03 | Dietetics | Malnutrition and frailty | Material-base — reconstrução pendente | 0 | 0 |
+| d02 | Dietetics | Clinical calculations | Manuscrito ampliado — em desenvolvimento | 1004 | 5 |
+| d03 | Dietetics | Malnutrition and frailty | Manuscrito ampliado — em desenvolvimento | 969 | 5 |
 | d04 | Dietetics | Diabetes and glycaemic management | Material-base — reconstrução pendente | 0 | 0 |
 | d05 | Dietetics | Cardiovascular nutrition | Material-base — reconstrução pendente | 0 | 0 |
 | d06 | Dietetics | Chronic kidney disease | Material-base — reconstrução pendente | 0 | 0 |
-| d07 | Dietetics | Gastrointestinal and coeliac care | Material-base — reconstrução pendente | 0 | 0 |
+| d07 | Dietetics | Gastrointestinal and coeliac care | Manuscrito ampliado — em desenvolvimento | 1202 | 6 |
 | d08 | Dietetics | Oncology and symptom management | Material-base — reconstrução pendente | 0 | 0 |
 | d09 | Dietetics | Paediatrics and maternal nutrition | Material-base — reconstrução pendente | 0 | 0 |
-| d10 | Dietetics | Enteral and parenteral nutrition | Material-base — reconstrução pendente | 0 | 0 |
+| d10 | Dietetics | Enteral and parenteral nutrition | Manuscrito ampliado — em desenvolvimento | 1353 | 7 |
 | d11 | Dietetics | Dysphagia and aged care | Material-base — reconstrução pendente | 0 | 0 |
 | d12 | Dietetics | Eating disorders and weight-inclusive care | Material-base — reconstrução pendente | 0 | 0 |
 | a01 | Australian Practice | Dietary guidelines and food labelling | Material-base — reconstrução pendente | 0 | 0 |
@@ -59,8 +59,8 @@ Trabalhar as disciplinas em paralelo e acompanhar dependências. Para cada unida
 | d13 | Dietetics | Energy, macronutrients and assessment | Material-base — reconstrução pendente | 0 | 0 |
 | d14 | Dietetics | Micronutrients and nutrient reference values | Manuscrito ampliado — em desenvolvimento | 1490 | 5 |
 | d15 | Dietetics | Biochemistry, laboratory interpretation and hydration | Manuscrito ampliado — em desenvolvimento | 1654 | 6 |
-| d16 | Dietetics | Liver and pancreatic disease | Material-base — reconstrução pendente | 0 | 0 |
-| d17 | Dietetics | Food allergy, intolerance and elimination diets | Material-base — reconstrução pendente | 0 | 0 |
+| d16 | Dietetics | Liver and pancreatic disease | Manuscrito ampliado — em desenvolvimento | 1137 | 6 |
+| d17 | Dietetics | Food allergy, intolerance and elimination diets | Manuscrito ampliado — em desenvolvimento | 1024 | 6 |
 | d18 | Dietetics | Wounds, surgery and rehabilitation | Material-base — reconstrução pendente | 0 | 0 |
 | d19 | Dietetics | Respiratory disease and neurological conditions | Material-base — reconstrução pendente | 0 | 0 |
 | d20 | Dietetics | Dietary assessment methods and food composition | Manuscrito ampliado — em desenvolvimento | 1576 | 6 |
@@ -86,59 +86,65 @@ Trabalhar as disciplinas em paralelo e acompanhar dependências. Para cada unida
 | d31 | Dietetics | Immunology, inflammation and disease-related malnutrition | Manuscrito ampliado — em desenvolvimento | 1595 | 6 |
 | d32 | Dietetics | Clinical pharmacology and nutrient–medication interactions | Material-base — reconstrução pendente | 0 | 0 |
 | d33 | Dietetics | Iron, vitamin B12 and folate: haematology and biochemical interpretation | Manuscrito ampliado — em desenvolvimento | 1934 | 7 |
-| d34 | Dietetics | Liver disease, portal hypertension and nutrition support | Material-base — reconstrução pendente | 0 | 0 |
+| d34 | Dietetics | Liver disease, portal hypertension and nutrition support | Manuscrito ampliado — em desenvolvimento | 1012 | 5 |
 | d35 | Dietetics | Inflammatory bowel disease, malabsorption and intestinal failure | Manuscrito ampliado — em desenvolvimento | 1758 | 7 |
-| d36 | Dietetics | Sports nutrition, exercise metabolism and energy availability | Material-base — reconstrução pendente | 0 | 0 |
+| d36 | Dietetics | Sports nutrition, exercise metabolism and energy availability | Manuscrito ampliado — em desenvolvimento | 1170 | 6 |
 | d37 | Dietetics | Bariatric and metabolic surgery: anatomy, deficiencies and follow-up | Material-base — reconstrução pendente | 0 | 0 |
 | d38 | Dietetics | Calcium, vitamin D, phosphate and bone metabolism | Manuscrito ampliado — em desenvolvimento | 1825 | 7 |
-| d39 | Dietetics | Fat-soluble vitamins, trace elements and nutrient interactions | Material-base — reconstrução pendente | 0 | 0 |
+| d39 | Dietetics | Fat-soluble vitamins, trace elements and nutrient interactions | Manuscrito ampliado — em desenvolvimento | 1102 | 6 |
 | d40 | Dietetics | Cardiovascular physiology, heart failure and fluid management | Material-base — reconstrução pendente | 0 | 0 |
 | d41 | Dietetics | Respiratory physiology, COPD and nutrition in respiratory disease | Material-base — reconstrução pendente | 0 | 0 |
 | d42 | Dietetics | Type 1 diabetes, glucose patterns and carbohydrate assessment | Material-base — reconstrução pendente | 0 | 0 |
 | d43 | Dietetics | Critical care nutrition, enteral and parenteral support | Material-base — reconstrução pendente | 0 | 0 |
 | d44 | Dietetics | Neurological nutrition, stroke, dysphagia and functional recovery | Material-base — reconstrução pendente | 0 | 0 |
 | d45 | Dietetics | Oncology nutrition, cachexia and treatment-related symptoms | Material-base — reconstrução pendente | 0 | 0 |
-| d46 | Dietetics | Applied epidemiology, diagnostic accuracy and critical appraisal | Material-base — reconstrução pendente | 0 | 0 |
+| d46 | Dietetics | Applied epidemiology, diagnostic accuracy and critical appraisal | Manuscrito ampliado — em desenvolvimento | 1069 | 6 |
 | a11 | Australian Practice | Population nutrition programme design, implementation and evaluation | Manuscrito ampliado — em desenvolvimento | 1676 | 6 |
-| d47 | Dietetics | Water-soluble vitamins and cellular coenzymes | Material-base — reconstrução pendente | 0 | 0 |
+| d47 | Dietetics | Water-soluble vitamins and cellular coenzymes | Manuscrito ampliado — em desenvolvimento | 1073 | 5 |
 | d48 | Dietetics | Adipose biology, insulin resistance and person-centred obesity care | Material-base — reconstrução pendente | 0 | 0 |
 | d49 | Dietetics | Gut physiology, microbiota and functional gastrointestinal disorders | Material-base — reconstrução pendente | 0 | 0 |
 | d50 | Dietetics | Geriatric nutrition, frailty and sarcopenia | Material-base — reconstrução pendente | 0 | 0 |
 | d51 | Dietetics | Paediatric feeding disorders and specialised nutrition support | Material-base — reconstrução pendente | 0 | 0 |
 | a12 | Australian Practice | Food chemistry, processing, preservation and nutrient retention | Manuscrito ampliado — em desenvolvimento | 2033 | 6 |
 | a13 | Australian Practice | Advanced food service management, procurement and quality improvement | Manuscrito ampliado — em desenvolvimento | 1498 | 6 |
-| i16 | IELTS | Academic English: clause structure, precision and scientific argument | Material-base — reconstrução pendente | 0 | 0 |
-| d52 | Dietetics | Evidence synthesis, dietary measurement and interpretation of research | Material-base — reconstrução pendente | 0 | 0 |
+| i16 | IELTS | Academic English: clause structure, precision and scientific argument | Manuscrito ampliado — em desenvolvimento | 1384 | 7 |
+| d52 | Dietetics | Evidence synthesis, dietary measurement and interpretation of research | Manuscrito ampliado — em desenvolvimento | 1236 | 6 |
 | i17 | IELTS | Academic Reading: research methods, inference and extended passage | Manuscrito ampliado — em desenvolvimento | 1447 | 7 |
 | d53 | Dietetics | Advanced nephrology: AKI, CKD and renal replacement therapy | Material-base — reconstrução pendente | 0 | 0 |
 | d54 | Dietetics | Gestational diabetes, pregnancy metabolism and antenatal nutrition | Material-base — reconstrução pendente | 0 | 0 |
 | d55 | Dietetics | Eating disorders, ARFID and multidisciplinary dietetic care | Material-base — reconstrução pendente | 0 | 0 |
 | d56 | Dietetics | Inherited metabolic disorders: PKU, galactosaemia and metabolic pathways | Material-base — reconstrução pendente | 0 | 0 |
 | d57 | Dietetics | Surgical nutrition, burns, trauma and wound repair | Material-base — reconstrução pendente | 0 | 0 |
-| d58 | Dietetics | Cell biology, membranes, enzyme kinetics and nutrient signalling | Material-base — reconstrução pendente | 0 | 0 |
+| d58 | Dietetics | Cell biology, membranes, enzyme kinetics and nutrient signalling | Manuscrito ampliado — em desenvolvimento | 1014 | 5 |
 | a14 | Australian Practice | Food analysis, analytical uncertainty and toxicology | Material-base — reconstrução pendente | 0 | 0 |
-| a15 | Australian Practice | Australian food law, labelling, allergens and claims | Material-base — reconstrução pendente | 0 | 0 |
+| a15 | Australian Practice | Australian food law, labelling, allergens and claims | Manuscrito ampliado — em desenvolvimento | 1007 | 5 |
 | d59 | Dietetics | Genetics, gene expression and nutritional genomics | Material-base — reconstrução pendente | 0 | 0 |
 | d60 | Dietetics | Nutrition-focused physical assessment, anthropometry and body composition | Manuscrito ampliado — em desenvolvimento | 1713 | 5 |
 | d61 | Dietetics | Functional anatomy and histology: absorption, perfusion and tissue structure | Material-base — reconstrução pendente | 0 | 0 |
 | d62 | Dietetics | General pathology and medical microbiology | Material-base — reconstrução pendente | 0 | 0 |
-| d63 | Dietetics | Individual vitamin pathways: A, D, E and K | Material-base — reconstrução pendente | 0 | 0 |
+| d63 | Dietetics | Individual vitamin pathways: A, D, E and K | Manuscrito ampliado — em desenvolvimento | 1213 | 6 |
 | d64 | Dietetics | Mineral physiology: sodium, potassium, magnesium, iodine, selenium and trace elements | Material-base — reconstrução pendente | 0 | 0 |
-| d65 | Dietetics | Integrated metabolism, bioactive compounds and energy regulation | Material-base — reconstrução pendente | 0 | 0 |
+| d65 | Dietetics | Integrated metabolism, bioactive compounds and energy regulation | Manuscrito ampliado — em desenvolvimento | 984 | 5 |
 | d66 | Dietetics | Rheumatology, autoimmune disease and nutrition | Material-base — reconstrução pendente | 0 | 0 |
 | d67 | Dietetics | Infectious disease nutrition: HIV, tuberculosis and acute infection | Material-base — reconstrução pendente | 0 | 0 |
-| d68 | Dietetics | Pancreatic disease, cystic fibrosis and exocrine insufficiency | Material-base — reconstrução pendente | 0 | 0 |
+| d68 | Dietetics | Pancreatic disease, cystic fibrosis and exocrine insufficiency | Manuscrito ampliado — em desenvolvimento | 948 | 5 |
 | d69 | Dietetics | Women's endocrine health: PCOS/PMOS, menopause and preconception | Material-base — reconstrução pendente | 0 | 0 |
 | d70 | Dietetics | Neonatal nutrition, prematurity, lactation and complementary feeding | Material-base — reconstrução pendente | 0 | 0 |
 | d71 | Dietetics | Adolescent nutrition, puberty and developmental health | Material-base — reconstrução pendente | 0 | 0 |
-| d72 | Dietetics | Sports nutrition: strength, endurance, periodisation and recovery | Material-base — reconstrução pendente | 0 | 0 |
+| d72 | Dietetics | Sports nutrition: strength, endurance, periodisation and recovery | Manuscrito ampliado — em desenvolvimento | 1402 | 7 |
 | d73 | Dietetics | Parenteral nutrition formulation, osmolarity, complications and home care | Material-base — reconstrução pendente | 0 | 0 |
 | d74 | Dietetics | Biostatistics: hypothesis tests, regression, power and scientific writing | Manuscrito ampliado — em desenvolvimento | 1855 | 7 |
 | a16 | Australian Practice | Food microbiology, HACCP and validated time-temperature control | Material-base — reconstrução pendente | 0 | 0 |
 | a17 | Australian Practice | Food technology, sensory evaluation, packaging and shelf life | Material-base — reconstrução pendente | 0 | 0 |
 | a18 | Australian Practice | Institutional leadership, food systems, policy and health economics | Material-base — reconstrução pendente | 0 | 0 |
 
-V5.8.9 • 35863 palavras de teoria ampliada, 125 seções e 68 atividades resolvidas em 21 manuscritos. Restam 99 unidades sem manuscrito. Auditoria formal adiada por decisão de Augusto até que a teoria esteja substancialmente mais desenvolvida.
+V5.8.10 • 58395 palavras de teoria ampliada, 240 seções e 133 atividades resolvidas em 41 manuscritos. Restam 79 unidades sem manuscrito. Auditoria formal adiada até que a teoria esteja substancialmente mais desenvolvida.
+
+- Da suspeita de doença celíaca à escolha do alimento — D07 D17 A15 D46
+- Da digestão à disponibilidade de vitaminas — D16 D68 D39 D63
+- Doença hepática e suporte nutricional — D34 D03 D02 D10 C05
+- Da célula ao desempenho esportivo — D58 D47 D65 D36 D72
+- Da evidência ao argumento científico — D52 I16
 
 Sequência sugerida para o caso de ressecção ileal — D38, D15, D35, D20, C02, I17. D33 e D21 dão suporte à interpretação. O texto de I17 é uma pesquisa fictícia para prática.
 

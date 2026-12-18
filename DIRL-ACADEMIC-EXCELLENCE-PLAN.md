@@ -55,3 +55,6 @@ Augusto explicitly deferred the formal audit until theory is substantially furth
 
 ## V5.8.9 — 18/12/2026
 Recovered the earlier 12-manuscript milestone within the 15 existing drafts. Added D38, D15, D35, D20, C02 and I17 with 39 sections, 9916 theory words and 21 worked prompts. No change to question IDs or storage. Continue theory first across tracks. Suggested continuation D39, D07, D16, D10, C05 and I16. Formal audit remains deferred. No independent clinical review.
+
+## V5.8.10 — 18/12/2026
+20 new manuscripts in five linked study sequences, 22532 words of theory, 115 sections, 65 worked exercises. Continue with large cross-disciplinary teaching blocks until the remaining 79 units have substantive teaching manuscripts. No formal audit yet. Existing question bank and storage unchanged.
