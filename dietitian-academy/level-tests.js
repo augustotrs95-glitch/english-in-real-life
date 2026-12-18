@@ -16,7 +16,9 @@ const levelAudio=[
 ["What is planned next?","Compare districts with different campaign exposure","Interview only express passengers","Replace all letters with online polls","Similar timetables reduce one source of confounding."]]
 ];
 const levelExtra=Object.fromEntries(levelAudio.flatMap(([audio,...items],j)=>items.map(([q,a,b,c,why],i)=>{let id='bench'+j+i;return [id,{id,audio,m:j?'i10':'i09',q,options:[[a,why],[b,''],[c,'']]}]})));
-const levelQ=id=>QQ[id]||levelExtra[id];
+const extra20=[["Saturday","Friday","Sunday"],["By the pharmacy side door","By the main delivery doors","By the rear loading area"],["$15","$20","$10"],["A personal padlock","A spare locker key","A volunteer shirt"],["On the staff room roster","By email to the supervisor","On the old induction form"],["The price of travel","The risk of a missed train","The duration of travel"],["A survey item was added","A fare trial was launched","A rail route was withdrawn"],["Former rail commuters","Current rail commuters","Regular student commuters"],["A new train service could explain the fall","The campaign began after data collection","Journey times came from a single district"],["Compare districts with different campaign exposure","Compare express trains with local stopping services","Compare postal replies with online student replies"]];
+const revisedExtra=Object.fromEntries(Object.values(levelExtra).map((q,i)=>[q.id,{...q,options:extra20[i].map((v,j)=>[v,q.options[j][1]])}]));
+const levelQ=(id,version)=>version===2?(QQ[id]||revisedExtra[id]):(v19Questions[id]||QQ[id]||levelExtra[id]);
 function levelState(){return S.benchmarks??={da:[],en:[],draft:{}}}
 function levelForm(k,n){
  let sets=[];
@@ -39,20 +41,20 @@ function levelCard(){
 function levelGraph(rows,labels,prop){
  if(!rows.length)return '<p>O primeiro resultado cria o ponto inicial. A linha aparece a partir do segundo.</p>';
  const colors=['#119d85','#d57825','#7d78eb','#398ed5'],w=Math.max(330,rows.length*70+55),X=i=>rows.length===1?175:36+i*(w-70)/(rows.length-1),Y=v=>148-v*1.28;
- return '<div style="overflow-x:auto"><svg role="img" aria-label="Progresso percentual por tentativa. Valores abaixo." width="'+w+'" height="184" style="display:block;min-width:100%" viewBox="0 0 '+w+' 184">'+[0,25,50,75,100].map(v=>'<path stroke="currentColor" opacity=".18" d="M32 '+Y(v)+'H'+(w-10)+'"/><text x="1" y="'+(Y(v)+4)+'" fill="currentColor" font-size="11">'+v+'</text>').join('')+labels.map((l,j)=>'<polyline fill="none" stroke="'+colors[j]+'" stroke-width="2.5" points="'+rows.map((r,i)=>X(i)+','+Y(r[prop][j])).join(' ')+'"/>'+rows.map((r,i)=>'<circle cx="'+X(i)+'" cy="'+Y(r[prop][j])+'" r="4" fill="'+colors[j]+'"><title>'+l+' '+r[prop][j]+'%</title></circle>').join('')).join('')+rows.map((r,i)=>'<text text-anchor="middle" x="'+X(i)+'" y="170" fill="currentColor" font-size="11">'+levelDate(r.time).slice(0,5)+' · '+(i+1)+'</text>').join('')+'</svg></div>'+labels.map((l,i)=>'<span style="display:inline-block;margin-right:12px;border-bottom:3px solid '+colors[i]+'">'+l+'</span>').join('')+rows.slice().reverse().map((r,i)=>'<p>#'+(rows.length-i)+' · '+levelDate(r.time)+' · '+r.form+'<br>'+labels.map((l,j)=>l+' '+r[prop][j]+'%').join(' · ')+'</p>').join('')
+ return '<div style="overflow-x:auto"><svg role="img" aria-label="Progresso percentual por tentativa. Valores abaixo." width="'+w+'" height="184" style="display:block;min-width:100%" viewBox="0 0 '+w+' 184">'+[0,25,50,75,100].map(v=>'<path stroke="currentColor" opacity=".18" d="M32 '+Y(v)+'H'+(w-10)+'"/><text x="1" y="'+(Y(v)+4)+'" fill="currentColor" font-size="11">'+v+'</text>').join('')+labels.map((l,j)=>'<polyline fill="none" stroke="'+colors[j]+'" stroke-width="2.5" points="'+rows.map((r,i)=>X(i)+','+Y(r[prop][j])).join(' ')+'"/>'+rows.map((r,i)=>'<circle cx="'+X(i)+'" cy="'+Y(r[prop][j])+'" r="4" fill="'+colors[j]+'"><title>'+l+' '+r[prop][j]+'%</title></circle>').join('')).join('')+rows.map((r,i)=>'<text text-anchor="middle" x="'+X(i)+'" y="170" fill="currentColor" font-size="11">'+levelDate(r.time).slice(0,5)+' · '+(i+1)+'</text>').join('')+'</svg></div>'+labels.map((l,i)=>'<span style="display:inline-block;margin-right:12px;border-bottom:3px solid '+colors[i]+'">'+l+'</span>').join('')+rows.slice().reverse().map((r,i)=>'<p>#'+(rows.length-i)+' · '+levelDate(r.time)+' · '+r.form+' · v'+(r.version||1)+'<br>'+labels.map((l,j)=>l+' '+r[prop][j]+'%').join(' · ')+'</p>').join('')
 }
 function levelHub(k){
  let st=levelState(),rows=st[k],last=rows.at(-1),delta=last?last.score-rows[0].score:0;
  main.innerHTML=b('← Início','tab:Dashboard','ghost')+'<h1>'+levelNames[k]+'</h1>'+p('<h3>'+(k==='da'?'30 questões · meta de 37 min 30 s':'20 questões · meta de 25 min')+'</h3><p>'+(k==='da'?'Dez questões por área. Escolha a melhor resposta. Depois, pratique três estações orais.':'Dois áudios em inglês e dois textos acadêmicos, cinco perguntas por bloco. Teste o som e ouça cada áudio uma vez. Depois, faça Writing e Speaking.')+'</p><p>Sem consulta. O tempo é uma referência e continua se você sair. Pode retomar após fechar a página. Só tentativas entregues entram no gráfico.</p>'+(k==='en'?b('Testar voz em inglês','lv:sound-en','block'):'')+b(st.draft[k]?'Continuar tentativa':last?'Refazer parte objetiva':'Começar parte objetiva','lv:start-'+k,'primary block')+
  '<p>Repita em condições semelhantes a cada 28 dias. As versões '+(k==='da'?'A, B e C':'A e B')+' alternam questões do banco e repetem algumas para comparação. Familiaridade e dificuldade podem afetar os resultados. Este treino independente não calcula band IELTS nem prevê aprovação.</p>')+
- p('<h3>Acertos por tentativa</h3>'+(last?'<p><b>'+last.score+'%</b> · '+(delta>0?'+':'')+delta+' pontos percentuais desde a primeira tentativa</p>'+b(last.practice?'Ver autoavaliação':k==='da'?'Completar oral DA':'Completar Writing e Speaking','lv:work-'+k,'primary block')+b('Correção da última tentativa','lv:review-'+k,'block'):'')+levelGraph(rows,['Total',...levelGroups[k]],'series')+rows.slice(0,-1).map((r,i)=>b('Rever #'+(i+1)+' · '+levelDate(r.time),'lv:review-'+k+'-'+i,'block')+(r.practice?b('Respostas práticas #'+(i+1),'lv:work-'+k+'-'+i,'block'):'')).join(''))+
+ p('<h3>Acertos por tentativa</h3><p>v2 indica alternativas revisadas. Compare de preferência provas da mesma versão. Mudanças de dificuldade e repetição de itens podem afetar a curva.</p>'+(last?'<p><b>'+last.score+'%</b> · '+(delta>0?'+':'')+delta+' pontos percentuais desde a primeira tentativa</p>'+b(last.practice?'Ver autoavaliação':k==='da'?'Completar oral DA':'Completar Writing e Speaking','lv:work-'+k,'primary block')+b('Correção da última tentativa','lv:review-'+k,'block'):'')+levelGraph(rows,['Total',...levelGroups[k]],'series')+rows.slice(0,-1).map((r,i)=>b('Rever #'+(i+1)+' · '+levelDate(r.time),'lv:review-'+k+'-'+i,'block')+(r.practice?b('Respostas práticas #'+(i+1),'lv:work-'+k+'-'+i,'block'):'')).join(''))+
  (rows.some(x=>x.practice)?p('<h3>Autoavaliação · critérios demonstrados</h3>'+levelGraph(rows.filter(x=>x.practice),levelRubrics[k].map(x=>x[0]),'ratings')):'')
 }
 function levelRun(k){
- let d=levelState().draft[k],from=d.page*5,items=d.list.slice(from,from+5),q=levelQ(items[0].id),last=from+5===d.list.length;
+ let d=levelState().draft[k],from=d.page*5,items=d.list.slice(from,from+5),q=levelQ(items[0].id,d.version),last=from+5===d.list.length;
  main.innerHTML='<div class="row"><b>'+levelGroups[k][items[0].g]+' · '+(from+1)+'–'+(from+5)+' / '+d.list.length+'</b><span id="level-clock"></span></div>'+bar(d.list.filter(x=>x.choice!==null).length*100/d.list.length)+
  (k==='en'?p(q.audio?'<p>Leia as cinco perguntas antes de ouvir. Repetições ficam registradas.</p>'+b('▶ Ouvir bloco · '+(d.plays[d.page]||0)+' reproduções','lv:audio-en','primary block')+b('Parar','stopbook'):'<div class="passage" style="white-space:pre-wrap">'+e(q.stim)+'</div>'):'')+
- items.map((x,i)=>{const q=levelQ(x.id);return p((k==='da'&&q.stim?'<div class="passage">'+e(q.stim)+'</div>':'')+'<h3>'+ (from+i+1)+'. '+e(q.q)+'</h3>'+x.order.map(j=>'<label class="lv-option"><input type="radio" name="lv'+i+'" data-level="'+k+'" data-index="'+(from+i)+'" value="'+j+'" '+(x.choice===j?'checked':'')+'> '+e(q.options[j][0])+'</label>').join(''))}).join('')+
+ items.map((x,i)=>{const q=levelQ(x.id,d.version);return p((k==='da'&&q.stim?'<div class="passage">'+e(q.stim)+'</div>':'')+'<h3>'+ (from+i+1)+'. '+e(q.q)+'</h3>'+x.order.map(j=>'<label class="lv-option"><input type="radio" name="lv'+i+'" data-level="'+k+'" data-index="'+(from+i)+'" value="'+j+'" '+(x.choice===j?'checked':'')+'> '+e(q.options[j][0])+'</label>').join(''))}).join('')+
  '<p id="level-error" role="alert"></p>'+(from?b('Anterior','lv:back-'+k):'')+b(last?'Entregar e corrigir':'Próximo bloco','lv:next-'+k,'primary block')+b('Salvar e sair','lv:hub-'+k,'block');
  levelTick()
 }
@@ -64,7 +66,7 @@ function levelFinish(k){
 function levelReview(k,index=-1){
  const r=levelState()[k].at(index),wrong=r.list.filter(x=>x.choice!==0),weak=r.series.slice(1).indexOf(Math.min(...r.series.slice(1))),ids=[...new Set(wrong.filter(x=>x.g===weak).map(x=>levelQ(x.id).m))];
  main.innerHTML='<h1>'+r.score+'% · '+(r.list.length-wrong.length)+'/'+r.list.length+'</h1>'+p('<p>'+levelGroups[k].map((g,i)=>g+' '+r.series[i+1]+'%').join(' · ')+'</p><p>Tempo decorrido '+Math.ceil((r.time-r.start)/60000)+' min'+(k==='en'?' · reproduções '+[0,1].map(i=>r.plays[i]||0).join(' / '):'')+'</p>'+b('Histórico e gráfico','lv:hub-'+k,'block')+(index===-1?b(k==='da'?'Oral DA':'Writing e Speaking','lv:work-'+k,'primary block'):'')+(ids.length?'<h3>Revisar primeiro · '+levelGroups[k][weak]+'</h3>'+ids.slice(0,3).map(id=>b(MM[id].title,'lesson:'+id,'block')).join(''):''))+
- r.list.map((x,i)=>{let q=levelQ(x.id);return p('<details '+(x.choice?'open':'')+'><summary>'+(x.choice?'✗':'✓')+' '+(i+1)+'. '+e(q.q)+'</summary>'+(q.stim||q.audio?'<p>'+e(q.audio||q.stim)+'</p>':'')+'<p>Sua escolha · '+e(q.options[x.choice][0])+'</p><p><b>'+e(q.options[0][0])+'</b> · '+e(q.options[0][1])+'</p></details>')}).join('')
+ r.list.map((x,i)=>{let q=levelQ(x.id,r.version);return p('<details '+(x.choice?'open':'')+'><summary>'+(x.choice?'✗':'✓')+' '+(i+1)+'. '+e(q.q)+'</summary>'+(q.stim||q.audio?'<p>'+e(q.audio||q.stim)+'</p>':'')+'<p>Sua escolha · '+e(q.options[x.choice][0])+'</p><p><b>'+e(q.options[0][0])+'</b> · '+e(q.options[0][1])+'</p></details>')}).join('')
 }
 
 const levelRubrics={
@@ -99,14 +101,14 @@ document.addEventListener('input',ev=>{
 function levelAct(value){
  let [a,k,index]=value.split('-'),st=levelState(),d=st.draft[k],rows=st[k],r=rows.at(-1);
  if(a==='sound')return audio('This is the sound check. Listen for a change to the original plan.');
- if(a==='audio'){if(!window.speechSynthesis)return alert('Voz indisponível. Abra em um navegador com síntese de voz.');d.plays[d.page]=(d.plays[d.page]||0)+1;save();document.querySelector('[data-act="lv:audio-en"]').textContent='▶ Ouvir novamente · '+d.plays[d.page];return audio(levelQ(d.list[d.page*5].id).audio)}
+ if(a==='audio'){if(!window.speechSynthesis)return alert('Voz indisponível. Abra em um navegador com síntese de voz.');d.plays[d.page]=(d.plays[d.page]||0)+1;save();document.querySelector('[data-act="lv:audio-en"]').textContent='▶ Ouvir novamente · '+d.plays[d.page];return audio(levelQ(d.list[d.page*5].id,d.version).audio)}
  window.speechSynthesis?.cancel();
  if(a==='hub')levelHub(k);
  if(a==='start'){
  if(!d){
  if(k==='en'&&!window.speechSynthesis)return alert('Este teste precisa de áudio. Abra em um navegador com síntese de voz.');
  if(r&&!r.practice&&!confirm('Ao começar outra tentativa, a parte prática anterior ficará arquivada sem pontuação. Continuar?'))return;
- st.draft[k]={form:'ABC'[rows.length%(k==='da'?3:2)],start:Date.now(),page:0,plays:{},list:levelForm(k,rows.length)};save()}
+ st.draft[k]={version:2,form:'ABC'[rows.length%(k==='da'?3:2)],start:Date.now(),page:0,plays:{},list:levelForm(k,rows.length)};save()}
  levelRun(k)}
  if(a==='back'||a==='next'){
  if(a==='next'&&d.list.slice(d.page*5,d.page*5+5).some(x=>x.choice===null)){document.getElementById('level-error').textContent='Responda às cinco perguntas deste bloco antes de avançar.';return}

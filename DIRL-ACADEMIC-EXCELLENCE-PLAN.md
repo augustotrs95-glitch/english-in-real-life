@@ -1,5 +1,13 @@
 # DIRL — Plano Diretor de Excelência Acadêmica
  
+## V5.8.20 · Alternative design and supervised practice · 19 December 2026
+
+Revised 659 four-option sets and 80 prompts within the 672 standalone questions. Preserved standard response formats and the 120 shared-list items. Across the standalone bank the keyed option was uniquely longest in 460 items before and 86 after. The number of sets with at most 30% length difference relative to the shortest option rose from 84 to 618. In the whole 792-item bank the uniquely longest count moved from 473 to 99. Length is measured in characters as displayed in the English answer strings. These are editorial measures. Difficulty and discrimination require response data.
+
+New benchmark rounds use v2 options, including the additional listening form. Existing rounds and drafts retain the old wording and answer order. Charts label versions. Compare like versions where possible and consider familiarity with repeated items. Revised questions show the rationale for the keyed response instead of outdated feedback tied to the previous distractors.
+
+The nine introductory practice criteria now include follow-up dilemmas, locally saved English responses, possible replies and observation prompts. These are formative exercises requiring further supervised practice. Tests cover the five baseline forms, answer order and historical wording, quantitative examples, mock scoring, navigation and storage.
+ 
 ## V5.8.19 · Curriculum review and extended matching · 18 December 2026
 
 The first curriculum mapping is live under Library and Progress. The structured evidence table is examCriteria in dietitian-academy/exam-cases.js. It covers the 55 identifiers in the [DA competency guide](https://dietitiansaustralia.org.au/sites/default/files/2022-09/National%20Competency%20Standards%20for%20Dietitians%20in%20Australia%20with%20guide.pdf). Each entry connects a learning objective to a module, a performance task and, where relevant, a case. These are editorial classifications. The site does not certify professional competence.
