@@ -1,4 +1,24 @@
 # DIRL — Plano Diretor de Excelência Acadêmica
+ 
+## V5.8.16 · DSR study priorities · 18 December 2026
+
+Use the official sample as a diagnostic before expanding the textbook. The preparation list gives scope, not prevalence. The historical eight-sitting study (2012–2016) describes equal representation of individual care, community/public health and food service management. Preserve all three in each Coach cycle. The current public exam page gives no disease-level ranking. Never convert a single linked case into estimates of disease frequency. Forum discussions offer peer support without verifiable item distributions.
+
+1. Start with food group serves, clinical priorities, diabetes and cardiovascular decisions, nutrient risk by life stage, menu cycles and targeted rural health promotion. Map the ten official items to the corresponding lessons.
+2. Expand Australian practice next. Include aged care catering, distribution, allergy management, HACCP, food law, cultural safety, dietary measurement, programme evaluation and health services. Integrate these with clinical cases and communication.
+3. Keep foundational mechanisms and advanced specialties available for reasoning and targeted remediation. Use local errors by area to select extra practice. Simulations use module-level proxies. Full practice uses 40 items per area for pacing, without claiming current official weighting.
+4. Rehearse all three oral tasks independently, including an interprofessional telephone negotiation. Keep clinical English and IELTS active. Formal audit remains deferred.
+
+- [MCQ](https://dietitiansaustralia.org.au/working-dietetics/skills-recognition-australia/process-overseas-educated-dietitians/written-mcq-exam-and-sample-exam-paper)
+- [Preparation resources](https://dietitiansaustralia.org.au/sites/default/files/2026-07/Resource%20list%20for%20MCQ%20examination.pdf#page=1)
+- [Official sample](https://dietitiansaustralia.org.au/sites/default/files/2022-01/Sample%20MCQ%20questions.pdf#page=1)
+- [Oral](https://dietitiansaustralia.org.au/working-dietetics/skills-recognition-australia/process-overseas-educated-dietitians/oral-exam)
+- [Oral checklist](https://dietitiansaustralia.org.au/sites/default/files/2026-04/Oral%20exam%20checklist.pdf#page=1)
+- [Historical validation study](https://minerva-access.unimelb.edu.au/rest/bitstreams/515e120d-a06c-51c0-8f6e-f7d225431a8c/retrieve#page=7)
+- [Peer discussion 1](https://www.reddit.com/r/dietetics/comments/vdif2t)
+- [Peer discussion 2](https://www.reddit.com/r/dietetics/comments/l1cv4h)
+
+## Previous baseline
 Baseline: V5.8.4, 17 December 2026. 93 modules, 565 MCQs, 116 constructed-response/practical activities, 25 integrated case sets, 24 flashcards. Internal development targets: 150 units, 3000 questions, 300 open activities, 150 cases, 1000 flashcards. Counts are NOT official requirements or percentages of mastery. This is a preliminary backlog, NOT the formal audit.
 
 ## Non-negotiable audit gate (user request)
