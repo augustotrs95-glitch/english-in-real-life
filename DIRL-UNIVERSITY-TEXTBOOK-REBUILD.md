@@ -1,5 +1,5 @@
 # DIRL — Registro integral da reconstrução universitária
-V5.8.12 — 18/12/2026. Inventário editorial, não auditoria acadêmica formal.
+V5.8.13 — 18/12/2026. Inventário editorial, não auditoria acadêmica formal.
 
 A instrução de Augusto prevalece: reconstruir TODOS os módulos existentes, com teoria original de profundidade universitária até nível avançado/mestrado, sem limite artificial de palavras ou duração, priorizando texto antes de questões. Não exigir que ele selecione pequenos blocos. As 120 unidades antigas são material-base; nenhuma deve ser considerada concluída simplesmente pelo número de módulos. A coluna manuscrito ampliado indica trabalho iniciado, não equivalência a tratado publicado. Não declarar revisão independente sem revisão qualificada.
 
@@ -92,16 +92,16 @@ Trabalhar as disciplinas em paralelo e acompanhar dependências. Para cada unida
 | d37 | Dietetics | Bariatric and metabolic surgery: anatomy, deficiencies and follow-up | Material-base — reconstrução pendente | 0 | 0 |
 | d38 | Dietetics | Calcium, vitamin D, phosphate and bone metabolism | Manuscrito ampliado — em desenvolvimento | 1825 | 7 |
 | d39 | Dietetics | Fat-soluble vitamins, trace elements and nutrient interactions | Manuscrito ampliado — em desenvolvimento | 1102 | 6 |
-| d40 | Dietetics | Cardiovascular physiology, heart failure and fluid management | Material-base — reconstrução pendente | 0 | 0 |
+| d40 | Dietetics | Cardiovascular physiology, heart failure and fluid management | Manuscrito ampliado — em desenvolvimento | 1008 | 6 |
 | d41 | Dietetics | Respiratory physiology, COPD and nutrition in respiratory disease | Material-base — reconstrução pendente | 0 | 0 |
-| d42 | Dietetics | Type 1 diabetes, glucose patterns and carbohydrate assessment | Material-base — reconstrução pendente | 0 | 0 |
+| d42 | Dietetics | Type 1 diabetes, glucose patterns and carbohydrate assessment | Manuscrito ampliado — em desenvolvimento | 998 | 6 |
 | d43 | Dietetics | Critical care nutrition, enteral and parenteral support | Material-base — reconstrução pendente | 0 | 0 |
 | d44 | Dietetics | Neurological nutrition, stroke, dysphagia and functional recovery | Material-base — reconstrução pendente | 0 | 0 |
 | d45 | Dietetics | Oncology nutrition, cachexia and treatment-related symptoms | Material-base — reconstrução pendente | 0 | 0 |
 | d46 | Dietetics | Applied epidemiology, diagnostic accuracy and critical appraisal | Manuscrito ampliado — em desenvolvimento | 1069 | 6 |
 | a11 | Australian Practice | Population nutrition programme design, implementation and evaluation | Manuscrito ampliado — em desenvolvimento | 1676 | 6 |
 | d47 | Dietetics | Water-soluble vitamins and cellular coenzymes | Manuscrito ampliado — em desenvolvimento | 1073 | 5 |
-| d48 | Dietetics | Adipose biology, insulin resistance and person-centred obesity care | Material-base — reconstrução pendente | 0 | 0 |
+| d48 | Dietetics | Adipose biology, insulin resistance and person-centred obesity care | Manuscrito ampliado — em desenvolvimento | 993 | 6 |
 | d49 | Dietetics | Gut physiology, microbiota and functional gastrointestinal disorders | Material-base — reconstrução pendente | 0 | 0 |
 | d50 | Dietetics | Geriatric nutrition, frailty and sarcopenia | Material-base — reconstrução pendente | 0 | 0 |
 | d51 | Dietetics | Paediatric feeding disorders and specialised nutrition support | Material-base — reconstrução pendente | 0 | 0 |
@@ -110,8 +110,8 @@ Trabalhar as disciplinas em paralelo e acompanhar dependências. Para cada unida
 | i16 | IELTS | Academic English: clause structure, precision and scientific argument | Manuscrito ampliado — em desenvolvimento | 1384 | 7 |
 | d52 | Dietetics | Evidence synthesis, dietary measurement and interpretation of research | Manuscrito ampliado — em desenvolvimento | 1236 | 6 |
 | i17 | IELTS | Academic Reading: research methods, inference and extended passage | Manuscrito ampliado — em desenvolvimento | 1447 | 7 |
-| d53 | Dietetics | Advanced nephrology: AKI, CKD and renal replacement therapy | Material-base — reconstrução pendente | 0 | 0 |
-| d54 | Dietetics | Gestational diabetes, pregnancy metabolism and antenatal nutrition | Material-base — reconstrução pendente | 0 | 0 |
+| d53 | Dietetics | Advanced nephrology: AKI, CKD and renal replacement therapy | Manuscrito ampliado — em desenvolvimento | 1036 | 6 |
+| d54 | Dietetics | Gestational diabetes, pregnancy metabolism and antenatal nutrition | Manuscrito ampliado — em desenvolvimento | 1126 | 6 |
 | d55 | Dietetics | Eating disorders, ARFID and multidisciplinary dietetic care | Material-base — reconstrução pendente | 0 | 0 |
 | d56 | Dietetics | Inherited metabolic disorders: PKU, galactosaemia and metabolic pathways | Material-base — reconstrução pendente | 0 | 0 |
 | d57 | Dietetics | Surgical nutrition, burns, trauma and wound repair | Material-base — reconstrução pendente | 0 | 0 |
@@ -138,7 +138,7 @@ Trabalhar as disciplinas em paralelo e acompanhar dependências. Para cada unida
 | a17 | Australian Practice | Food technology, sensory evaluation, packaging and shelf life | Material-base — reconstrução pendente | 0 | 0 |
 | a18 | Australian Practice | Institutional leadership, food systems, policy and health economics | Material-base — reconstrução pendente | 0 | 0 |
 
-V5.8.12 • 80121 palavras de teoria ampliada, 391 seções e 261 atividades resolvidas em 73 manuscritos. Restam 47 unidades sem manuscrito. Auditoria formal adiada até que a teoria esteja substancialmente mais desenvolvida.
+V5.8.13 • 85282 palavras de teoria ampliada, 421 seções e 286 atividades resolvidas em 78 manuscritos. Restam 42 unidades sem manuscrito. Auditoria formal adiada até que a teoria esteja substancialmente mais desenvolvida.
 
 - Da suspeita de doença celíaca à escolha do alimento — D07 D17 A15 D46
 - Da digestão à disponibilidade de vitaminas — D16 D68 D39 D63

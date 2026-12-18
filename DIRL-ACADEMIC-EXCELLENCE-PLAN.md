@@ -66,3 +66,7 @@ Foram integrados os manuscritos i00–i15, c01, c03, c04 e c06–c10. São 13.61
 ## V5.8.12 • 18/12/2026 • Nutrição clínica e dietoterapia
 
 Integração de D01, D04, D05, D06, D08, D09, D11 e D12 em três percursos, com 8.115 palavras novas em 53 seções e 40 atividades comentadas, incluindo oito casos para defesa oral em inglês. Total de 73 unidades com manuscrito em desenvolvimento. Restam 47 de dietética e prática profissional. Manter a prioridade na teoria. Próximo bloco sugerido de fisiopatologia e condutas especializadas em D40, D42, D48, D53 e D54. Sem auditoria formal ou revisão clínica independente nesta etapa.
+
+## V5.8.13 • 18/12/2026 • Fisiopatologia e condutas especializadas
+
+D40, D53, D48, D42 e D54 em dois percursos com 5.161 palavras, 30 seções e 25 atividades comentadas, incluindo cinco casos de defesa oral. O total chega a 78 unidades com manuscrito em desenvolvimento. Restam 42. Prosseguir com D13, D18, D43, D57 e D73 sobre avaliação das necessidades, recuperação cirúrgica e suporte nutricional. A auditoria e a revisão clínica independente continuam pendentes.
