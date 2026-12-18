@@ -70,3 +70,9 @@ Integração de D01, D04, D05, D06, D08, D09, D11 e D12 em três percursos, com 
 ## V5.8.13 • 18/12/2026 • Fisiopatologia e condutas especializadas
 
 D40, D53, D48, D42 e D54 em dois percursos com 5.161 palavras, 30 seções e 25 atividades comentadas, incluindo cinco casos de defesa oral. O total chega a 78 unidades com manuscrito em desenvolvimento. Restam 42. Prosseguir com D13, D18, D43, D57 e D73 sobre avaliação das necessidades, recuperação cirúrgica e suporte nutricional. A auditoria e a revisão clínica independente continuam pendentes.
+
+## V5.8.14 • 18/12/2026 • Cobertura inicial dos 120 módulos
+
+Os 28 módulos restantes de dietética e 14 de prática profissional receberam 42 manuscritos em desenvolvimento, 20.567 palavras novas, 210 seções e 126 atividades comentadas. Oito percursos conectam os capítulos. Cada caso em inglês está incluído na leitura. O banco de simulados permanece separado.
+
+A próxima etapa editorial é aprofundar os textos, com prioridade a mecanismos fisiopatológicos, raciocínio quantitativo, situações clínicas longitudinais, limites de aplicabilidade das diretrizes e prática oral. A existência de um texto por unidade não define a conclusão científica. Permanecem pendentes a auditoria formal e a revisão independente.
