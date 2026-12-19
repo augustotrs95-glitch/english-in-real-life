@@ -36,7 +36,7 @@ function stats25(){
 }
 const pct25=a=>a.length?Math.round(100*a.filter(x=>x.correct).length/a.length):0
 function next25(filter){
- const data=stats25(),signals={}
+ const data=familyStats6(),signals={}
  const signal=(id,time,points)=>{if(core25[id]&&Date.now()-time<28*day&&!data.some(x=>QQ[x.id].m===id&&x.time>=time))signals[id]=(signals[id]||0)+points}
  for(const k of ['da','en']){
  const row=levelState()[k].at(-1)
@@ -46,7 +46,7 @@ function next25(filter){
  if(last)last.rate.forEach((v,i)=>{if(v<80)signal(i?'i07':'i09',last.time,(80-v)/2)})
  return Object.keys(core25).filter(id=>!filter||group25(id)===filter).map(id=>{
  const rows=data.filter(x=>QQ[x.id].m===id),wrong=rows.filter(x=>!x.correct),pool=Q.filter(q=>q.m===id),late=pool.filter(due)
- const sorted=shuffle(pool).sort((a,b)=>rank(b)-rank(a))
+ const ranked=shuffle(pool).sort((a,b)=>rank(b)-rank(a)),families=new Map();for(const q of ranked)if(!families.has(family26(q)))families.set(family26(q),q);const sorted=[...families.values()]
  function rank(q){return wrong.some(t=>t.id===q.id)?4:due(q)?3:rows.some(t=>t.id===q.id)?0:1}
  return {id,rows,wrong,pool:sorted,late,signal:signals[id],score:(signals[id]||0)+(wrong.length?300-pct25(rows):0)+(late.length?100:0)+(!rows.length?40:0)+Math.min(20,wrong.length)-rows.length/100}
  }).sort((a,b)=>b.score-a.score)[0]
@@ -58,7 +58,7 @@ function dash25(){
 function page25(s){main.innerHTML=b('← Início','tab:Dashboard','ghost')+s;window.scrollTo(0,0)}
 function coach25(){
  const data=stats25(),errors=data.filter(a=>!a.correct),cats=reasons25.map((t,j)=>errors.filter(a=>S.causes25?.[a.id]===j).length)
- page25('<h1 id="adaptive25">Coach · últimos 28 dias</h1>'+dash25()+p('<h3>Prontidão de treino</h3><p>Última resposta por família de enunciados. Variações apenas numéricas contam uma vez. Sinal interno de consistência a partir de 20 itens, 80% de acerto e metade dos módulos essenciais da área amostrados. O gráfico usa todas as respostas por dia. Repetições influenciam a curva. Nenhum indicador prevê aprovação ou banda.</p>')+
+ page25('<h1 id="adaptive25">Coach · últimos 28 dias</h1>'+delayedCard6()+dash25()+p('<h3>Prontidão de treino</h3><p>Última resposta por família de enunciados. Variações apenas numéricas contam uma vez. Sinal interno de consistência a partir de 20 itens, 80% de acerto e metade dos módulos essenciais da área amostrados. O gráfico usa todas as respostas por dia. Repetições influenciam a curva. Nenhum indicador prevê aprovação ou banda.</p>')+
  Object.entries(groups25).map(([g,title])=>{
  const rows=[...new Map(data.filter(a=>group25(QQ[a.id].m)===g).map(a=>[family26(QQ[a.id]),a])).values()],ids=Object.keys(core25).filter(id=>group25(id)===g),touched=ids.filter(id=>rows.some(a=>QQ[a.id].m===id)).length,n=next25(g)
  const days={}
