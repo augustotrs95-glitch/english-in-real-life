@@ -1,5 +1,11 @@
 # DIRL — Plano Diretor de Excelência Acadêmica
  
+## V5.8.21 · Applied study and error review · 19 December 2026
+
+Added 27 sections and nine open tasks to d11, a03, d52, a18, d62, d55, d66, i09 and i10. The live book collection now has 707 sections and 458 tasks. Added 28 original decision and calculation items plus eight synthetic English listening items with explanations, chapter links and a focused training route. Total bank size is 828. Existing benchmark selection excludes the new material to preserve the five previous forms.
+
+The revision list uses recorded practice attempts, ranks unresolved consecutive misses and clears an item on a correct answer. Independent benchmark history and concept-level intervals remain separate. Tests include the 36 new item flows, review and resolution, all chapter targets, 95 arithmetic checks and the older forms. Further evidence of performance should come from learner attempts, supervised feedback and independent review. The exercises are original, not official examination questions.
+ 
 ## V5.8.20 · Alternative design and supervised practice · 19 December 2026
 
 Revised 659 four-option sets and 80 prompts within the 672 standalone questions. Preserved standard response formats and the 120 shared-list items. Across the standalone bank the keyed option was uniquely longest in 460 items before and 86 after. The number of sets with at most 30% length difference relative to the shortest option rose from 84 to 618. In the whole 792-item bank the uniquely longest count moved from 473 to 99. Length is measured in characters as displayed in the English answer strings. These are editorial measures. Difficulty and discrimination require response data.

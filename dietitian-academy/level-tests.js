@@ -25,7 +25,7 @@ function levelForm(k,n){
  if(k==='da'){
  const topics=['d01 d04 d05 d14 d33 d17 d03 d07 d23 d11','a09 a02 a08 a13 a15 a05 a16 a07 a18 a12','a06 a01 a11 a03 a10 d20 a04 d21 d46 d52'];
  sets=topics.map(s=>s.split(' ').map((m,i)=>{
- const qs=Q.filter(q=>q.m===m&&!q.audio&&!q.match);return qs[(i+(i===0?0:n%3))%qs.length]}));
+ const qs=Q.filter(q=>q.m===m&&!q.audio&&!q.match&&!q.focus21);return qs[(i+(i===0?0:n%3))%qs.length]}));
  }else{
  const block=m=>Q.filter(q=>q.m===m&&q.id.includes('advanced-'));
  sets=[n%2?Object.values(levelExtra):[...block('i09'),...block('i10')],[...block(n%2?'i08':'i07'),...Q.filter(q=>q.m==='i17')]];
