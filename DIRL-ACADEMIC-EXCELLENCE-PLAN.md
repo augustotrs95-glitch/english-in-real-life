@@ -1,4 +1,9 @@
 # DIRL — Plano Diretor de Excelência Acadêmica
+## V5.8.27 · Remediation after the internal audit · 19 December 2026
+
+Expanded all 50 sections across D19, D37, D45, D49, D51, D56, D59, D64, D67 and D70. These remain seven P2 and three P3 modules. Total manuscript count is 134,801 words. Added targeted Portuguese reasoning to 54 existing answers, clarified the salt conversion factor and preserved stable IDs and answer order. No new bank items. Feedback stays hidden during mocks.
+
+Revisited all 127 unresolved URLs from the original 367. Another 27 yielded direct content, bringing original-address access to 267. Twelve alternate abstracts or versions were retrieved, 50 located via indexing, 34 via related records or editorial pages, two have supplementary material and two are informal forum discussions. Do not equate locating metadata with verification of a claim. Added five supplementary reading links outside the original denominator. Independent expert validation and claim-by-claim checking remain outstanding.
 ## V5.8.26 · Phase 5 internal audit · 19 December 2026
 
 Reconciled all 55 performance codes with the national standards. All have a module and task, 52 link to an extended matching case. Nine introductory competencies now include a separate applied judgement item and supervised transfer prompt. Retain the introductory rating pending evidence of performance.
