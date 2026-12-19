@@ -1,5 +1,11 @@
 # DIRL — Plano Diretor de Excelência Acadêmica
  
+## V5.8.23 · Clinical laboratory, anatomy and medicines · 19 December 2026
+
+The dashboard, bank and library include a clinical laboratory with six interactive schematic plates, twelve fictional inpatient and outpatient charts and their medication reviews, six English consultations, and twenty-eight quantitative models. Hospital and pharmacology views share the same twelve records. Each includes selected laboratory data, a follow-up event and a model handover. Cases are educational and require local protocols and independent clinical review.
+
+There are 1,500 bank items. The 492 additions comprise 96 chart questions, 36 diagram questions, 24 communication questions and 336 numerical exercises (28 models, 12 data sets each). Mixed written simulations cap each of the new calculation models at one item. Repeat practice within a model is intentionally available through the calculations menu. The original five benchmark forms are unchanged. Checks covered the new item flows, model arithmetic recomputed from question text, draft fields, synthesised speech requests, existing exams and source-linked chapter routes. Diagram plates are functional schematics, not diagnostic images. Voice quality depends on available device voices.
+ 
 ## V5.8.22 · Metabolic physiology, clinical interpretation and live practice · 19 December 2026
 
 Extended d26, d27, d28, d29, d06, d33, d04, d10, d38, d41, d68 and d47 with 36 sections, 12 open tasks and 180 original questions. The dashboard offers 12-item mixed recall and 15-item chapter drills. Practice results link back to the relevant teaching sections. There are now 1008 bank items, 743 manuscript sections and 470 open chapter tasks. The five established benchmark forms remain unchanged.
