@@ -1,5 +1,11 @@
 # DIRL — Plano Diretor de Excelência Acadêmica
  
+## V5.8.22 · Metabolic physiology, clinical interpretation and live practice · 19 December 2026
+
+Extended d26, d27, d28, d29, d06, d33, d04, d10, d38, d41, d68 and d47 with 36 sections, 12 open tasks and 180 original questions. The dashboard offers 12-item mixed recall and 15-item chapter drills. Practice results link back to the relevant teaching sections. There are now 1008 bank items, 743 manuscript sections and 470 open chapter tasks. The five established benchmark forms remain unchanged.
+
+Added two independent three-station DA rehearsal circuits, four IELTS Academic Writing assignments with complete illustrative responses and six Speaking tasks with two spoken Part 2 examples. The 16 new tasks support saved self-checks. Model answers and case responses are original teaching material, without official marks or independent clinical review. Tests exercise clocks, role prompts, models, links, review, backup, established forms and 145 quantitative examples. Monitor practice outcomes and revise distractors where needed.
+ 
 ## V5.8.21 · Applied study and error review · 19 December 2026
 
 Added 27 sections and nine open tasks to d11, a03, d52, a18, d62, d55, d66, i09 and i10. The live book collection now has 707 sections and 458 tasks. Added 28 original decision and calculation items plus eight synthetic English listening items with explanations, chapter links and a focused training route. Total bank size is 828. Existing benchmark selection excludes the new material to preserve the five previous forms.

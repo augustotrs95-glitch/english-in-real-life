@@ -29,17 +29,17 @@ function hub21(compact=false){
  const links=b('Casos e cálculos · 28','cycle21:da','primary block')+b('Listening · 8 áudios','cycle21:en','block');
  const backlog=errors.length?'<p><b>'+errors.length+' pendentes</b> · '+errors.filter(x=>x.n>1).length+' com erro repetido desde o último acerto.</p>'+b('Rever '+Math.min(12,errors.length)+' pendentes','cycle21:errors','block'):'<p>Nenhuma questão com erro pendente no treino.</p>';
  if(compact)return p(intro+backlog+b('Abrir treinos e capítulos','tab:Question Bank','block'));
- return p(intro+links+'<details><summary>Estudar por assunto · 9 capítulos</summary>'+Object.entries(units21).map(([id,u])=>'<div class="line"><b>'+e(u.title)+'</b>'+b('Ler aprofundamento','read21:'+u.items[0].key,'block')+b('Treinar 4 questões','cycle21:'+id,'block')+'</div>').join('')+'</details><h3>Erros para revisar</h3>'+backlog+'<small>Banco de questões e simulados · nivelamentos ficam separados. Um acerto retira a questão desta lista. O histórico continua salvo.</small>'+errors.slice(0,12).map(({q,n})=>'<details><summary>'+n+'× · '+e(q.focus21||MM[q.m].title)+'</summary><p>'+e(q.q)+'</p>'+b('Rever teoria',q.focus21?'read21:'+q.id:'lesson:'+q.m,'block')+'</details>').join(''))
+ return p(intro+links+'<details><summary>Estudar por assunto · 9 capítulos</summary>'+Object.entries(units21).map(([id,u])=>'<div class="line"><b>'+e(u.title)+'</b>'+b('Ler aprofundamento','read21:'+u.items[0].key,'block')+b('Treinar 4 questões','cycle21:'+id,'block')+'</div>').join('')+'</details><h3>Erros para revisar</h3>'+backlog+'<small>Banco de questões e simulados · nivelamentos ficam separados. Um acerto retira a questão desta lista. O histórico continua salvo.</small>'+errors.slice(0,12).map(({q,n})=>'<details><summary>'+n+'× · '+e(q.focus21||MM[q.m].title)+'</summary><p>'+e(q.q)+'</p>'+b('Rever teoria',(q.focus21||q.unit22)?'read21:'+q.id:'lesson:'+q.m,'block')+'</details>').join(''))
 }
 function section21(q){
- return q.focus21?'<p><b>'+e(q.focus21)+'</b></p>'+b('Rever explicação no capítulo','read21:'+q.id,'block'):''
+ return q.unit22?b('Rever mecanismo no capítulo','read21:'+q.id,'block'):q.focus21?'<p><b>'+e(q.focus21)+'</b></p>'+b('Rever explicação no capítulo','read21:'+q.id,'block'):''
 }
 function go21(kind){
  const pool=kind==='errors'?pending21().slice(0,12).map(x=>x.q):shuffle(Q.filter(q=>q.focus21&&(kind==='da'?!q.audio:kind==='en'?q.audio:q.m===kind)));
  if(pool.length)start(pool,'Deep mission')
 }
 function read21(id){
- const q=QQ[id];if(!q?.focus21)return;
+ const q=QQ[id];if(!q?.focus21&&!q?.unit22)return;
  if(window.speechSynthesis)window.speechSynthesis.cancel();
  nbActive=null;session=null;report=null;taskGroup=null;task=null;flash=null;lesson=q.m;tab=MM[q.m].track;show();
  document.getElementById('textbook-'+q.m+'-'+q.section21)?.scrollIntoView({block:'start'})
