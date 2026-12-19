@@ -1,4 +1,11 @@
 # DIRL — Plano Diretor de Excelência Acadêmica
+## V5.8.26 · Phase 5 internal audit · 19 December 2026
+
+Reconciled all 55 performance codes with the national standards. All have a module and task, 52 link to an extended matching case. Nine introductory competencies now include a separate applied judgement item and supervised transfer prompt. Retain the introductory rating pending evidence of performance.
+
+Checked all 797 sections in 120 modules for structure and text overlap, and 1,500 bank items for structural integrity. Recomputed 366 numeric keys independently with decimal arithmetic. The remaining bank has structural checks and targeted subject review, not universal scientific sign-off. The separate IELTS paper has 80 tested keys. No identical prompts with context. 1,167 distinct wording families after abstracting numbers. Readiness de-duplicates numerical variants without erasing practice logs.
+
+Screened 367 distinct source addresses from textbooks and the exam matrix, including supplemental routes. 240 yielded content, 127 require direct follow-up. Access is not evidence of scientific validity. Report and source flags appear in the dashboard and chapters. Critical sample includes GLIM, CKD, ADIPS, AuSPEN, hypoglycaemia, allergy, iodine, food safety and exam formats. Remaining work includes source-by-claim review, independent assessment of distractors, cultural review and expert clinical sign-off. No change to certification status.
 ## V5.8.25 · Integrated exam practice · 19 December 2026
 
 - Added targeted applications to 189 essential sections in 55 priority modules. Original reading modes and identifiers remain intact. Independent scientific review remains pending.
