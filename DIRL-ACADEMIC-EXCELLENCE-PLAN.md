@@ -1,4 +1,10 @@
 # DIRL — Plano Diretor de Excelência Acadêmica
+## V5.8.25 · Integrated exam practice · 19 December 2026
+
+- Added targeted applications to 189 essential sections in 55 priority modules. Original reading modes and identifiers remain intact. Independent scientific review remains pending.
+- IELTS 7 to 8 includes personal targets, model comparisons, one timed four-skill set with 80 marked responses, shorter synthesised listening scripts, two writing tasks and guided speaking. Productive skills use self-review. No automatic band scores.
+- Added option comparisons to the existing 120 extended matching items and three branching dialogues with feedback on choices.
+- Coach uses a 28-day window, recent assessments, overdue concepts and a learner-labelled error notebook. Readiness thresholds are training heuristics. Existing local progress and 28-day assessment forms retained.
  
 ## V5.8.24 · Exam-first study pathway · 19 December 2026
 
