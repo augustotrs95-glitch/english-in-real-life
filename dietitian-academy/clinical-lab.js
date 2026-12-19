@@ -82,7 +82,7 @@ function route23(a,v){
  view23=null;return start(pool,'Deep mission')
  }
  if(a==='book23'){
- const u=groups23[type][i];view23=null;session=null;report=null;lesson=u.m;tab=MM[lesson].track;show();document.getElementById('textbook-'+u.m+'-'+u.first)?.scrollIntoView({block:'start'});return
+ const u=groups23[type][i];view23=null;session=null;report=null;lesson=u.m;tab=MM[lesson].track;show();jump24(u.m,u.first);return
  }
  if(a==='open23'){window.speechSynthesis?.cancel();
  session=null;report=null;nbActive=null;task=null;taskGroup=null;lesson=null;flash=null;view23={type,i,pt:-1,hidden:true};window.scrollTo(0,0)

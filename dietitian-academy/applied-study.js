@@ -42,5 +42,5 @@ function read21(id){
  const q=QQ[id];if(!q?.focus21&&!q?.unit22)return;
  if(window.speechSynthesis)window.speechSynthesis.cancel();
  nbActive=null;session=null;report=null;taskGroup=null;task=null;flash=null;lesson=q.m;tab=MM[q.m].track;show();
- document.getElementById('textbook-'+q.m+'-'+q.section21)?.scrollIntoView({block:'start'})
+ jump24(q.m,q.section21)
 }

@@ -169,7 +169,9 @@ function start(action,btn){
  group='review';document.querySelectorAll('#main .ra-review .chapter-text').forEach(n=>{if(!n.closest('details:not([open])'))add(n,'Revisão',0)});
  }else{
  const secs=[...document.querySelectorAll('#main section[id^="textbook-"]')];
+ const single=action==='from'&&secs[Number(btn.dataset.section)]?.dataset?.coreonly==='yes'&&secs[Number(btn.dataset.section)].dataset.priority!=='0';
  secs.forEach((s,i)=>{
+ if(single?i!==Number(btn.dataset.section):s.dataset?.coreonly==='yes'&&s.dataset.priority!=='0')return;
  const title=$('h3',s).textContent;
  const hint=/Clinical reasoning|Oral case|Academic Reading|Listening practice/i.test(title)?'en':'pt';
  add($('h3',s),title,i,hint);
@@ -185,7 +187,7 @@ function init(){
  const found=document.querySelector('#main .ra-card');
  if(found===card)return;
  clear();card=found;if(!card)return;
- owner=card.dataset.module;
+ owner=card.dataset.module+(card.dataset.focus24==='yes'?':exam':'');
  if(!available){card.querySelectorAll('button,details').forEach(n=>n.hidden=true);document.querySelectorAll('#main [data-ra]').forEach(n=>n.hidden=true);status();return}
  $('[data-setting="rate"]').value=String(speed);
  $('[data-setting="language"]').value=mode;

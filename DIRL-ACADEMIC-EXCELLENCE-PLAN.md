@@ -1,5 +1,11 @@
 # DIRL — Plano Diretor de Excelência Acadêmica
  
+## V5.8.24 · Exam-first study pathway · 19 December 2026
+
+Exam mode is the default. Full study remains selectable and retains all manuscripts. Each of the 120 modules has a specific performance objective, an internal priority and section assignments in exam-focus.js. Across 797 sections there are 362 core sections within their topic, 233 for remedial study and 202 for optional enrichment. The initial pass selects only the core sections of 55 priority-one modules, including 137 sections for written DA, 23 for clinical English and 29 for IELTS. The other 48 P2 modules consolidate skills. The 17 P3 modules are outside the default coach rotation.
+
+Priority is an educational judgement informed by DA entry-level expectations, Australian practice resources, the published MCQ sample, oral tasks and Academic IELTS skills. No frequency estimate is inferred. A completed short practice set indicates participation, not competence or a predicted score. The reader skips non-core sections in exam mode, supports explicit playback of a selected extra and keeps separate bookmarks. Tests covered both modes, 120 outlines, 103 practice sets, pending coach sessions, links, grading and the previous benchmarks.
+ 
 ## V5.8.23 · Clinical laboratory, anatomy and medicines · 19 December 2026
 
 The dashboard, bank and library include a clinical laboratory with six interactive schematic plates, twelve fictional inpatient and outpatient charts and their medication reviews, six English consultations, and twenty-eight quantitative models. Hospital and pharmacology views share the same twelve records. Each includes selected laboratory data, a follow-up event and a model handover. Cases are educational and require local protocols and independent clinical review.

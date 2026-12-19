@@ -580,5 +580,5 @@ function atlasOpen(id,mark,button){
  const u=atlasUnits.find(x=>x.id===id);if(!u)return;
  if(mark){const s=atlasStore();if(s[id])delete s[id];else s[id]=Date.now();save();button.textContent=s[id]?'✓ Leitura registrada · desfazer':'Registrar leitura';return}
  window.DirlReader?.stop();nbActive=null;report=null;session=null;task=null;lesson=id;taskGroup=null;tab=MM[id].track;show();
- document.getElementById('textbook-'+id+'-'+u.index)?.scrollIntoView({block:'start'})
+ jump24(id,u.index)
 }
