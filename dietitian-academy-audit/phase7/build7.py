@@ -54,6 +54,41 @@ for groups in bank.values():
                 assert len(opts)==4 and q["answer"]==0
                 q.update(level=int(level),stem=stem,options=opts,why=why)
 assert not ch,ch
+balance={l.split("|")[0]:l.split("|")[1:] for l in pathlib.Path("p7-balance.txt").read_text().splitlines() if l.strip()}
+# Choose between editorially reviewed distractor phrasings to minimise simple length cues.
+import random
+fns=[len,lambda x:-len(x),lambda x:len(x.split()),lambda x:-len(x.split()),lambda x:len(re.findall(r'\band\b',x.lower())),lambda x:-len(re.findall(r'\b(only|alone|sole|solely|all|always|never|irrespective|regardless|without|permanently|automatically)\b',x.lower()))]
+def heur(opts,key):
+    v=[]
+    for fn in fns:
+        scores=list(map(fn,opts));top=max(scores)
+        v.append((1/scores.count(top)) if scores[key]==top else 0)
+    return v
+for form in 'ab':
+    qs=[q for g in bank[form] if g['kind']!='matching' for q in g['items']]
+    choices=[]
+    base=[sum(heur(q['options'],q['answer'])[i] for q in qs) for i in range(len(fns))]
+    for q in qs:
+        if q['id'] in balance:
+            old=q['options'];new=[old[0],*balance.pop(q['id'])]
+            dif=[b-a for a,b in zip(heur(old,0),heur(new,0))]
+            choices.append((q,new,dif))
+    target=len(qs)/4
+    def loss(v):return sum((k-target)**2 for k in v[:4])+0.5*sum((k-target)**2 for k in v[4:])
+    rng=random.Random(700+ord(form));best=(loss(base),[False]*len(choices))
+    for restart in range(60):
+        v=base[:];bits=[False]*len(choices)
+        for _ in range(4):
+            inds=list(range(len(choices)));rng.shuffle(inds)
+            for i in inds:
+                dif=choices[i][2]
+                n=[x+(-1 if bits[i] else 1)*d for x,d in zip(v,dif)]
+                if loss(n)<loss(v) or rng.random()<0.035:
+                    bits[i]=not bits[i];v=n
+            if loss(v)<best[0]:best=(loss(v),bits[:])
+    for take,(q,new,dif) in zip(best[1],choices):
+        if take:q['options']=new
+assert not balance,balance
 for groups in bank.values():
     for g in groups:
         for q in g['items']:q['id']='v7-'+q['id']

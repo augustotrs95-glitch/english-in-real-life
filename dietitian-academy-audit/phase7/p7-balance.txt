@@ -1,0 +1,45 @@
+a01-2|Restrict potassium-rich produce and review intake subsequently|Preserve food choices and focus on sodium and fluid|Reduce protein portions and add fruit-based snacks
+a01-3|Predominantly fluid change: recalculate renal target weight|Likely intentional loss from CKD dietary modification|Stable nutritional status given current body mass
+a02-1|Peripheral PN pending recovery of swallowing function|Central PN to deliver controlled water and protein|Supervised trial of fortified oral supplements
+a03-4|Ferritin and total protein during the next flare|Early repeat full blood count and serum protein|Repeat dietary recall and estimated iron density
+a04-3|Mean sensor glucose, insulin and carbohydrate totals|Morning glucose, insulin and carbohydrate timing|Exercise intensity, steps and mean sensor glucose
+a05-4|Repeated weight measured under comparable conditions|Serial BMI using standardised standing height|Serial abdominal girth at a consistent site
+a06-1|Trial increased fluid thickness under supervision|Increase supervision with prescribed meals|Request smaller portions of soft food
+a06-2|Dilute the puree and increase its portion size|Fortify purees with finely ground dry toppings|Replace the purees with smooth nutrient-dense beverages
+a06-4|Prescribed meals delivered and measured plate waste|Texture prescription frequency and staff competency|Serving temperature and proportion consumed
+a07-2|Estimate requirements and establish portion targets|Attribute the change to familial growth variation|Use weight-for-age to assign micronutrient diagnosis
+a08-4|Rising CRP with stable vitals and electrolytes|Unchanged albumin with improved oral intake|Minor weight increase with improved functional performance
+a09-3|Carbohydrate-controlled menu built around gluten-free starches|Symptom records to identify inadvertent exposures|Home menu based on established safe foods
+a09-4|Symptoms and reported strict dietary avoidance|Purchasing records and gluten-free meal counts|Repeated weight and dietary diversity score
+a11-1|Both stages met the total-time criterion|Second-stage cooling failed between 24°C and 4°C|Acceptable cooling based on final storage temperature
+a11-3|Reduce refrigeration delay and monitor cabinet temperature|Expand cool-room capacity and final-product sampling|Larger covered vessels with more frequent checks
+a12-4|Purchase price, packaging and storage capacity|Delivery frequency, invoice cost and pack weight|Nutrient specification, menu diversity and stock
+a13-3|Compare order volume across wards with different error rates|Assess staff feedback on ordering software usability|Compare ingredient costs and preparation time by ward
+a14-4|Training competency and total incident report frequency|Supplier documentation and annual menu compliance|Monthly meal volume and allergy complaint rates
+a16-2|Change in lunch-skipping prevalence at follow-up|Change in household food insecurity after implementation|Change in mean dietary quality relative to baseline
+a18-1|Draft the evidence-based proposal before arranging final community approval|Consult health-service attendees about willingness to participate|Plan around existing external service capacity
+a18-4|Reduce delivery according to measured demand|Intensify the original recruitment campaign|Transfer funding to higher-attendance services
+a19-1|Consistent significant benefit in each study|Identical effect magnitude across the sampled populations|Minimal likelihood of selective publication
+a19-2|Exclude the least precise study|Pool studies with the same effect direction|Apply the overall pooled estimate to relevant populations
+a19-4|Base recommendations on pooled magnitude and significance|Require a homogeneous pooled estimate before implementation|Apply the mean reduction to individual risk decisions
+a26-1|Dietary saturated fat intake and fasting triglyceride trend|Dietary sodium intake, salt brands and food labels|Vitamin C sources and estimated daily fruit portions
+a31-1|Agreement with a validated independent criterion|Predictive validity for future disease outcomes|Accurate estimation of absolute nutrient intake
+a32-1|Accept following review of consistency with dietary guidelines|Disclose the agreement during each relevant consultation|Use the product as the standard recommendation
+b03-1|Routine outpatient review based on current BMI|Complete the food diary before medical referral|Establish triage using the exercise history
+b03-4|Weight trajectory, calorie estimates and exercise expenditure|Meal adherence, weight and exercise duration|Feared foods, meal attendance and body weight
+b04-4|Reduction in daily carbohydrate and meal size|Maternal weight trajectory and compliance with meal plan|Completed food logs and proportion of planned meals
+b05-4|Daily scale weight and beverage volume|Rehydration drinks consumed and body mass index|Serum albumin and reported thirst at review
+b06-4|Improved appetite, weight and regular meal intake|Weight stability with reported fatigue reduction|Documented supplement prescription and stable body weight
+b08-4|Protein prescription and number of supplements delivered|Wound dimensions and dressing use|Serum albumin, total protein and BMI
+b09-2|Extend the broad exclusion for longer observation|Reintroduce all excluded groups using a fixed menu|Provide complete substitutes for excluded food groups
+b11-2|Use immediately based on the final exposure period|Rapidly chill before use at the next service|Reserve the batch for staff meals
+b14-3|Cost per purchased kilogram adjusted for carton size|Cost per nominal serve from pack information|Cost per portion using historical recipe yields
+b14-4|Supplier assurances, delivery frequency and invoice price|Purchasing-team preference and available storage|Tasting results and previous menu acceptance
+b15-2|Failure to calculate serving energy density|Failure to assess consumer menu preferences|Failure to benchmark comparable product prices
+b15-4|Cereal purchases and reported allergy incidents|Training completion and supplier approval records|Breakfast acceptance and product substitution frequency
+b16-2|Scheduling likely explains the entire observed increase|The increase is likely due to altered eligibility|Eligibility changes prevent descriptive comparison of attendance
+b17-2|Statistical significance and direction of effect|Significant findings within exploratory subgroups|Study sample size and distribution of participants
+b18-1|Translate letters and increase clinic advertising|Expand clinician-designed dietary education|Target appointment capacity to existing regular attendees
+b20-4|Select based on average cost per outcome|Prioritise the lowest overall budget|Compare incremental ratios with participant satisfaction
+b25-1|Adapt texture to match impaired hand function|Prescribe a liquid-only diet to reduce difficulty|Consider enteral feeding for difficult utensil use
+b30-1|Set standing orders at previous consumption|Use average returns as the safety stock|Maintain volume and improve returned stock handling
