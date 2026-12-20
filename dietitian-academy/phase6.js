@@ -11,6 +11,7 @@ function build6(){
   m.questions.push(q);Q.push(q);QQ[q.id]=q
  }
  applyAcademic61();
+ applyScience62();
 }
 const numbers6=s=>String(s).replace(/−/g,'-').match(/^\s*[$]?([+-]?\d+(?:,\d{3})*(?:\.\d+)?)\s*([%A-Za-z²³µμ/ ·]*)$/)
 function arithmetic6(q,j){
@@ -133,10 +134,10 @@ function delayedCard6(){
  return p('<h3>O que ficou depois de 48 horas?</h3><p>Últimos 28 dias · uma família por módulo, mesmo quando mudam os números.</p><p>Erros na primeira tentativa · '+d.missed+'<br>Reavaliados após 48 h · '+d.retested+'<br>Acertos recuperados · '+(d.retested?d.recovered+' de '+d.retested:'aguardando nova tentativa')+'<br>Acertos mantidos · '+(d.kept?d.stable+' de '+d.kept:'aguardando nova tentativa')+'</p><small>A comparação usa a primeira resposta do período e a última após pelo menos 48 h. A repetição pode refletir memória do item. Não estima sua nota oficial nem prova o efeito do Coach.</small>'+(d.due.length?b('Revisar agora · '+Math.min(12,d.due.length)+' famílias','six:delayed','primary block'):'<p>Nenhuma revisão de 48 h pendente neste modo.</p>'))
 }
 function sixPanel(){
- return p('<div class="eyebrow">Fase 6 · preparação avançada</div><h3>Aplicar sem consultar</h3><p>120 questões novas · 6 casos em equipe · revisão após 48 h</p>'+b('Abrir Fase 6','six:home','primary block'))
+ return p('<div class="eyebrow">Fase 6 · preparação avançada</div><h3>Aplicar sem consultar</h3><p>120 questões novas · 6 casos em equipe · revisão após 48 h</p>'+b('Abrir Fase 6','six:home','primary block')+b('Validação científica V6.2','six:science62','block'))
 }
 function lesson6(id){
- return p('<div class="eyebrow">Fase 6 · '+e(id.toUpperCase())+'</div><h3>'+e(chapters6[id][0])+'</h3>'+b('Resolver antes de ler','six:one:'+id,'block')+b('Ler a explicação','jump24:'+id+'-'+DIRL_TEXTBOOKS[id].sections.findIndex(x=>x[0].endsWith(chapters6[id][0])),'block')+refsPage6(id)+(notes61[id]?p('<h3>Double check V6.1</h3>'+b('Ler revisão focal','jump24:'+id+'-'+(DIRL_TEXTBOOKS[id].sections.length-1),'block')+b('Resolver questão auditada','six:auditquestion:'+id,'block')):''))
+ return p(b('Ficha de validação científica','six:science62chapter:'+id,'block'))+p('<div class="eyebrow">Fase 6 · '+e(id.toUpperCase())+'</div><h3>'+e(chapters6[id][0])+'</h3>'+b('Resolver antes de ler','six:one:'+id,'block')+b('Ler a explicação','jump24:'+id+'-'+DIRL_TEXTBOOKS[id].sections.findIndex(x=>x[0].endsWith(chapters6[id][0])),'block')+refsPage6(id)+(notes61[id]?p('<h3>Double check V6.1</h3>'+b('Ler revisão focal','jump24:'+id+'-'+(DIRL_TEXTBOOKS[id].sections.length-1),'block')+b('Resolver questão auditada','six:auditquestion:'+id,'block')):''))
 }
 function refsPage6(id){
  const extra=moreSources6[id]
@@ -202,6 +203,8 @@ function sixAction(v){
  if(op==='pace')return startPacing61(arg)
  if(op==='oral61')return oral61()
  if(op==='audit61')return auditPage61()
+ if(op==='science62')return sci62page()
+ if(op==='science62chapter')return sci62chapter(arg)
  if(op==='history61')return history61()
  if(op==='auditquestion')return start([QQ['audit61-'+arg]],'Practice')
  if(op==='case')return case6(+arg)
@@ -349,7 +352,7 @@ function timingReport61(s){
  const slowest=[...a].sort((m,n)=>n.seconds-m.seconds).slice(0,10);
  return p('<h2>Relatório de tempo oculto</h2><div class="grid">'+metric('Tempo total',fmt61(x.elapsed))+metric('Média por item',a.length?fmt61(avg):'—')+metric('Acima de 75 s',slow.length+'/'+a.length)+metric('Não respondidas',s.list.length-a.length)+'</div><p>Tempo individual = da apresentação da questão até confirmar a resposta. Tempo geral também inclui transições. Interrupções e troca de aba contam como tempo de prova.</p>'+(x.unansweredSeconds?'<p>Último item não respondido: '+fmt61(x.unansweredSeconds)+' acumulados sem resposta.</p>':'')+(previous&&x.mode===2?'<p>Comparação com a 1ª tentativa: '+fmt61(previous.elapsed)+' → '+fmt61(x.elapsed)+'; '+previous.correct+'/'+previous.total+' → '+a.filter(y=>y.correct).length+'/'+s.list.length+' acertos. As provas são diferentes: compare ritmo e tópicos, não uma equivalência oficial.</p>':'')+'<h3>10 questões mais demoradas</h3>'+slowest.map(y=>'<p><b>'+y.index+'. '+fmt61(y.seconds)+'</b> · '+(y.correct?'correta':'incorreta')+' · '+e(MM[QQ[y.id].m].title)+'</p>').join('')+'<details><summary>Todos os tempos individuais ('+a.length+')</summary>'+a.map(y=>'<div class="line"><b>'+y.index+'. '+fmt61(y.seconds)+' · '+(y.correct?'correta':'incorreta')+'</b><p>'+e(QQ[y.id].q)+'</p></div>').join('')+'</details><p><small>Não existe nota de aprovação prevista: a DA ajusta a nota de corte à dificuldade da versão oficial.</small></p>');
 }
-function auditCard61(){return p('<h2>Double check V6.1 · 20/12/2026</h2><p>11 pontos críticos confrontados com fontes e 11 novos exercícios. Validação estrutural completa não equivale a revisão clínica independente de todos os capítulos. Prioridades pedagógicas não são frequências oficiais.</p>'+b('Abrir revisão de evidências','six:audit61','block')+b('Treinar oral por estação','six:oral61','block')+pacingCard61());}
+function auditCard61(){return p('<h2>Validação científica V6.2</h2><p>Rastreio de cada módulo, seções e questões; verificação focal de fontes externas e atualizações clínicas e regulatórias. Parecer humano independente ainda pendente.</p>'+b('Matriz de validação científica','six:science62','block'))+p('<h2>Double check V6.1 · 20/12/2026</h2><p>11 pontos críticos confrontados com fontes e 11 novos exercícios. Validação estrutural completa não equivale a revisão clínica independente de todos os capítulos. Prioridades pedagógicas não são frequências oficiais.</p>'+b('Abrir revisão de evidências','six:audit61','block')+b('Treinar oral por estação','six:oral61','block')+pacingCard61());}
 function auditPage61(){
  const rows=rows26();
  page25('<h1>Auditoria ampliada · V6.1</h1>'+p('<h2>Escopo e limites</h2><p>'+rows.length+' módulos · '+rows.reduce((s,r)=>s+r.n,0)+' seções · '+Q.length+' questões. A estrutura e o histórico foram revisados. As fontes abaixo apoiam afirmações específicas, não são certificação da obra inteira.</p><p>O MCQ oficial tem 120 itens em 150 minutos, com três formatos. O oral tem três cenários separados. Os 55 critérios DA são mapeados, mas cobertura curricular não comprova competência individual.</p>'+link25(examSources.mc,'MCQ oficial')+' · '+link25(examSources.oral,'Oral oficial')+' · '+link25('https://dietitiansaustralia.org.au/working-dietetics/standards-and-scope/national-competency-standards-dietitians','Competências oficiais'))+
