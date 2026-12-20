@@ -1,0 +1,69 @@
+@|d01|C|d03|single|
+3|A patient has BMI 29, lost 9% of usual weight unintentionally and has eaten under half of usual intake for three weeks. Which conclusion is most justified?|Nutrition risk merits comprehensive assessment despite current BMI|Current BMI excludes clinically important loss of tissue from undernutrition|Weight reduction establishes improvement in health regardless of circumstances|Dietary intake needs review only if current BMI falls below a reference range|Recent involuntary loss and reduced intake matter at any BMI. Body size alone cannot exclude malnutrition.
+@|d02|C|d15|single|
+4|A patient with chronic inflammation has low Hb, low transferrin saturation and elevated ferritin. Which is the most useful next interpretation?|Iron availability may be impaired despite elevated ferritin; assess broader clinical context|Ferritin above the reference interval establishes sufficient iron availability to marrow|Low haemoglobin with elevated ferritin establishes iron overload as the sole diagnosis|Transferrin saturation is uninterpretable whenever inflammation is present|Inflammation confounds ferritin and can restrict iron availability; clinical context and further assessment are needed.
+@|d03|C|d10|case|A patient recovering from illness has consumed very little for seven days. The clinical team identifies potential refeeding risk and sets hypothetical eventual targets of 1,600 kcal, 70 g protein, and 1,700 mL fluid from all sources. Formula supplies 1.25 kcal/mL, 55 g protein/L and 800 mL water/L. A further 100 mL of water is given with medications.
+3|Which priority precedes progression to the eventual full targets?|Risk assessment, team-agreed advancement and clinical/biochemical monitoring|Reach the eventual energy target immediately before assessing electrolytes|Determine current BMI and exclude risk if it is above normal|Use a calorie target alone and monitor weight at the next routine appointment|Recent very low intake may confer refeeding risk; assessment and monitoring precede advancement. BMI and weight alone are not adequate safeguards.
+3|At eventual full energy target, what volume of formula is required?|1,280 mL|1,600 mL|1,250 mL|2,000 mL|1600/1.25=1280 mL. This is a hypothetical full-target calculation, not an initial feeding rate.
+4|How much protein is supplied at that volume?|70.4 g|55.0 g|88.0 g|60.5 g|1.28 L×55 g/L=70.4. Compare protein and energy independently.
+4|How much additional water is required for the stated fluid target?|576 mL|676 mL|420 mL|1,024 mL|Formula water=1.28×800=1024. 1700−1024−100=576. 676 omits medication water; 420 subtracts formula volume.
+%|d04|C|d20|Select the best primary assessment variable for each specific clinical question. Options may repeat.
+Comparable dry weight trend;Reduces confounding from fluctuating fluid volume.
+Serial weight-for-length or growth trajectory;Assesses child growth over time in appropriate chart context.
+Bedside observed meal intake;Quantifies actual eating and practical feeding barriers.
+Dietary supplement reconciliation;Reviews product, frequency, and adherence.
+Serial glucose pattern with meal and medication timing;Describes temporal glycaemic relationships.
+Swallowing safety assessment;Informs safe consistency and route.
+Electrolyte trends during nutrition advancement;Identify metabolic changes in susceptible patients.
+Symptom-linked food exposure record;Helps evaluate patterns and tolerance.
+Functional muscle assessment;Provides information about strength or performance.
+3|An oedematous patient gains 2 kg in two days while intake remains poor; estimate longer-term tissue trajectory.|1|Fluid change dominates short-term scale weight; comparable dry-weight trend helps interpretation.
+3|A toddler's weight has crossed centiles while mealtimes have become stressful.|2|Serial growth is central, with feeding and clinical assessment.
+4|A patient with diabetes reports recurrent lows only after late afternoon activity.|5|Temporal glucose, activity, medicine and meal data help explain patterns.
+4|During nutrition advancement in a severely intake-restricted patient, detect a possible emerging refeeding complication.|7|Electrolyte trends within clinical monitoring are a key safety assessment.
+@|d05|F|a08|single|
+3|A tray of chilled ready-to-eat potentially hazardous food is held between 5°C and 60°C for 2 h 40 min cumulatively. Which action fits the Australian rule when other controls are met?|Use within the remaining cumulative four-hour window; do not refrigerate for later use|Refrigerate for later service because the exposure is under four hours|Discard immediately because any exposure beyond two hours is prohibited|Restart the time limit after transfer to a different service location|Under the 2-hour/4-hour rule, between two and four cumulative hours allows use within the limit but not refrigeration for later.
+@|d06|F|a13|single|
+4|An ingredient costs $6/kg purchased and edible yield is 80%. An alternative costs $7/kg purchased and yields 100%. Which has lower ingredient cost per edible kilogram?|Alternative at $7.00 compared with $7.50 for the first|First at $6.00 compared with $7.00 for the alternative|First at $4.80 compared with $7.00 for the alternative|Alternative at $5.60 compared with $6.00 for the first|6/0.8=7.50 per edible kg, so the alternative is cheaper under this limited comparison.
+@|d07|F|a09|case|A care facility reviews 60 trays after complaints. Nine have order errors, including three allergen-related near misses. Most tickets were copied manually during a roster shortage. No injury has been reported.
+3|What is the observed tray error rate?|15%|5%|9%|6.7%|9/60=0.15. Near misses alone represent 5% of sampled trays, not total errors.
+4|Which incident category most urgently needs safety review?|Allergen-related near misses despite the absence of injury|The most frequent non-allergen complaint irrespective of harm|Ticket formatting complaints without potential impact on delivery|All errors only after a sufficient number of injuries is recorded|Potential severity matters; near misses reveal control failures before actual injury.
+4|Which intervention is most directly targeted to manual transcription risk?|Test reliable transfer of the current prescribed order with verification at plating|Introduce a general customer satisfaction survey without evaluating ticket transfer|Increase staff meal discounts to improve service morale and accuracy|Replace printed menus without linking them to current prescription records|The failure is potentially at order transfer; verify that current clinical orders survive handovers.
+3|Which evaluation best detects genuine improvement?|Repeat representative audit with identical definitions and safety-specific counts|Compare total reported complaints despite altered recording procedures|Review staff attendance at training as the sole endpoint|Count accurate trays only and omit total trays sampled|Comparable denominators and definitions detect performance; process measures alone cannot establish safety.
+%|d08|F|a16|Match the primary foodservice control described. Options may repeat.
+Supplier specification verification;Confirms actual ingredient information and suitability.
+Batch cooling monitoring;Measures actual time and core temperature at relevant intervals.
+Recipe yield calculation;Relates raw inputs to usable portions.
+Allergen segregation;Reduces cross-contact during storage and preparation.
+Tray order reconciliation;Compares meal delivered with prescribed order.
+Corrective action for deviation;Holds affected product and addresses failed limits.
+Calibration check;Assesses thermometer or other instrument accuracy.
+Food waste measurement;Quantifies discarded or unconsumed food.
+Staff training assessment;Evaluates knowledge or demonstrated skill.
+3|A replacement premade sauce arrives with updated ingredients and must be checked before approval.|1|Supplier and actual ingredient verification precede release.
+4|A temperature trace misses the required cooling stage. The batch is isolated for investigation.|6|Holding affected food after a detected failure is corrective action.
+3|A kitchen weighs prepared vegetables before and after trimming to establish usable quantity.|3|This is edible yield measurement used in recipe/cost planning.
+4|A ward has repeated mismatches between prescribed orders and what is delivered.|5|Direct reconciliation identifies discrepancies at the point of delivery.
+@|d09|P|d46|single|
+3|In a cohort, 24 of 200 exposed and 12 of 200 unexposed participants develop an outcome. What is the crude risk ratio?|2.0|0.5|6.0|1.2|Risks are 12% and 6%; RR=2.0. Six is the percentage-point difference.
+@|d10|P|d74|single|
+4|A trial reports a between-group mean difference of −0.4 units, 95% CI −0.9 to +0.1. Which interpretation is best?|Direction favours intervention but the estimate is compatible with no difference|The intervention is proven equivalent to control because zero lies inside|The intervention has a statistically established harmful effect of +0.1 units|The interval contains 95% of individual participants' measured changes|The interval expresses uncertainty in the estimate; equivalence requires an appropriate design and prespecified margins.
+@|d11|P|a11|case|A community partnership provides subsidised produce boxes. Eligible population is estimated at 800 households. During the first three months, 240 households receive boxes. Interviews identify that delivery excludes several remote streets. No baseline food intake measure was collected.
+2|What is the estimated initial reach?|30%|24%|33%|70%|240/800=30%. Reach is exposure relative to eligibility, not improvement in diet.
+4|Which finding most directly identifies an equity issue?|Eligible households on remote streets cannot access current delivery|The number of boxes delivered varies from week to week|The programme budget was approved before implementation|The first distribution day coincided with a public holiday|A systematic access disparity tied to geography is an equity concern.
+4|Which conclusion about dietary change is justified at three months?|Reach is known, but dietary change cannot be inferred from reach alone|Dietary quality improved in 30% of eligible households because they received boxes|No dietary improvement occurred because baseline measurement was omitted|The subsidy caused identical improvement for all households reached|Exposure is process, not a direct measure of change or causal impact; absent baseline limits assessment but does not prove no effect.
+3|Which next step best supports improved evaluation and service access?|Co-design delivery adaptations and collect comparable outcome and reach data|Limit eligibility to existing delivery streets to increase the reach percentage|Replace all outcome questions with counts of boxes dispatched|Report only interviews from households already receiving the service|Address the structural barrier with affected residents and measure outcomes and equitable coverage.
+%|d12|P|d21|Choose the main research or evaluation issue for each scenario. Options can be reused.
+Confounding;A third variable is associated with exposure and outcome.
+Differential recall;Groups remember past exposure differently.
+Selection bias;Participation mechanism distorts observed association.
+Measurement validity;Whether an instrument measures the intended construct.
+Measurement reliability;Whether repeated measurement is consistent.
+Process measure;Captures delivery or implementation.
+Outcome measure;Captures change in intended target.
+Equity indicator;Captures differences between relevant population groups.
+Cost-effectiveness ratio;Relates resource use to an outcome.
+3|A questionnaire gives nearly identical results on repeat administration, without comparison against any other measure.|5|Consistency supports reliability, not validity by itself.
+4|An apparent association between food intake and disease weakens after accounting for age, which differed between exposure groups.|1|Age may have confounded the crude relationship.
+3|A service records how many planned workshops were actually delivered.|6|Delivery of a scheduled component is process.
+4|A programme measures changes in access separately for residents with and without reliable transport.|8|Subgroup comparisons directly address distribution and equity.

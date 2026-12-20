@@ -1,0 +1,121 @@
+a01-1|Dietary phosphate additives, phosphate binder timing and protein intake|Recorded sodium and fluid intake, plus the recent pattern of oedema|Usual dietary acid load, fibre intake and bicarbonate supplementation
+a01-2|Start a low-potassium produce list and reassess energy intake at the next visit|Preserve food choices and focus initial dietary review on sodium and fluid|Reduce overall protein portions and substitute additional fruit-based snacks
+a01-3|Likely fluid change; estimate the percentage using the new weight|Probable intentional loss in response to CKD dietary modification|Stable nutritional status given the patient's current body mass
+a01-4|Lower potassium accompanied by delayed reassessment of poor appetite|An increase in estimated renal filtration with persistently poor intake|Lower estimated dietary potassium with an unchanged biochemical trend
+a02-1|Short-term peripheral PN pending recovery of oral swallowing ability|Central PN to permit precise delivery of both water and protein|A trial of fortified oral supplements under direct meal supervision
+a03-1|Anaemia of inflammation with preserved usable iron availability|Mixed iron and folate deficiency primarily causing megaloblastosis|Anaemia from reduced erythropoietin production with adequate iron supply
+a03-3|A three-day iron-rich food count and a repeat weight measurement|Current micronutrient supplement dose and usual physical activity|Trends in energy expenditure, BMI and habitual meal frequency
+a03-4|Ferritin and total serum protein drawn during the next flare|A repeat full blood count during the first forty-eight hours|Repeat diet recall and a measure of dietary iron density
+a04-3|Mean sensor glucose, total daily insulin and total carbohydrate|Fasting glucose, morning insulin timing and carbohydrate portions|Exercise intensity, total steps and weekly mean sensor glucose
+a04-4|Lower HbA1c and lower average glucose across the full week|More stable daily carbohydrate totals and meal-related glucose|A lower estimated daily insulin requirement and stable body weight
+a05-1|The present measured weight corrected for usual clothing|An ideal weight calculated from a validated predictive equation|The lowest weight recorded during the most recent admission
+a05-2|Three standard larger meals with reduced between-meal intake|Low protein moderate-energy meals during medical management|Low-residue meals with greater emphasis on liquid volume
+a05-3|Serum sodium trend, urine sodium and daily weight alone|Prevailing sodium target and estimated dietary fluid volume|The sodium content of oral supplements and prescribed medicines
+a05-4|Repeated current body weight at the same time of day|Serial BMI based on verified standing height and weight|Serial abdominal girth taken at a marked anatomical site
+a06-1|Arrange a supervised trial of a higher fluid thickness|Increase mealtime supervision and continue the prescribed menu|Ask kitchen staff to make smaller portions of softer food
+a06-2|Add more water to puree and increase total portion volume|Fortify by topping purees with finely ground dry foods|Use a smooth nutrient-dense beverage in place of the solid meal
+a06-4|Percentage of prescribed meals delivered and plate waste|Frequency of texture prescriptions and annual staff training|Average serving temperature and proportion of meals eaten
+a07-1|A three-day intake diary and parental height assessment|A single growth assessment with an energy requirement estimate|An observed mealtime with a record of milk intake
+a07-2|Focus first on estimated energy requirements and portion targets|Attribute the pattern primarily to familial growth variation|Use weight-for-age to assign an isolated micronutrient diagnosis
+a07-3|Offer additional milk after meals to meet calculated energy needs|Set fixed portion targets for each meal and monitor completion|Prioritise familiar smooth foods and defer changes to textures
+a07-4|Weekly home weights on the available household scale|Number of bites eaten during an observed follow-up meal|Milk volume, length-for-age and parental satisfaction with meals
+a08-1|Recent albumin and total protein concentrations|Current BMI and estimated resting energy requirements|CRP trend and postoperative wound healing progress
+a08-3|Meet full current energy and protein targets using the measured weight|Prioritise anti-inflammatory management before advancing nutrition support|Use protein supplementation to target the lowered serum albumin
+a08-4|A rise in CRP with stable vital signs and electrolytes|Unchanged albumin with a larger meal on the second day|A small rise in weight with improving functional performance
+a09-1|Trial wheat avoidance while retaining barley and rye before testing|Arrange testing once symptoms respond to a gluten-free trial|Start a low-FODMAP trial and use symptom response to prioritise tests
+a09-2|Fibre intake and the timing of the last high-fibre meal|Current bloating severity and the duration of prior symptoms|Recent iron supplementation and current haemoglobin concentration
+a09-3|Use a carbohydrate-controlled meal plan built around gluten-free starches|Use symptom records during meals to identify inadvertent exposures|Provide a home menu based on known safe individual foods
+a09-4|Symptom burden and a report of strict dietary avoidance|Food purchasing records and the number of gluten-free meals|Repeat body weight and a single dietary diversity score
+a10-1|Start a standard high-energy, high-fibre meal pattern and adjust later|Prioritise foods rich in antioxidants to support nutritional recovery|Plan three concentrated warm meals to maximise total daily intake
+a10-2|Cachexia is mainly explained by reduced intake and oral tolerance|Cachexia is defined by a low current weight relative to height|Improved appetite indicates the metabolic component has resolved
+a10-3|Begin parenteral support using the current weight-loss percentage|Extend the initial oral plan and reassess at the routine treatment review|Select enteral support based on predicted requirements and weight
+a10-4|Prescribed target energy, record of provision and serum protein|Serum albumin, body weight and calculated energy expenditure|Post-treatment weight, average meal size and daily supplement count
+a11-1|Both stages met limits based on the total elapsed time|Second stage failed due to the rate from 24°C to 4°C|Acceptable first-stage cooling based on the final storage temperature
+a11-2|Reheat to service temperature and document the final temperature|Transfer to cold storage while awaiting tomorrow's scheduled checks|Reassign to a later hot-holding service after further reheating
+a11-3|Reduce time to refrigeration and monitor cabinet air temperature|Increase final product sampling and extend cool-room capacity|Use a larger covered vessel with more frequent cold-room checks
+a11-4|A successful validation batch and completion of staff training|Repeated air-temperature readings and clean equipment records|Lower deviation counts with unchanged number of recorded batches
+a12-4|Price per purchased kilogram, packing format and storage volume|Supplier delivery frequency, invoice costs and net pack weight|Nutrient specification, menu variety and current stock holdings
+a13-2|Missing snacks because of their impact on nutrition targets|Wrong beverages because of potential patient preference concerns|The most frequently reported type from the customer survey
+a13-3|Compare daily order volume between the wards with different error rates|Review staff feedback on the perceived usability of ordering software|Compare ingredient costs and average meal production time by ward
+a13-4|Compare monthly incident reports from voluntary reporting|Collect a repeat survey of kitchen staff on perceived accuracy|Repeat an audit on the ward with the largest initial error count
+a14-2|Review the tray ticket during final meal assembly|Review all item numbers when preparing the next menu cycle|Add a check by the ward at the point of consumption
+a14-3|Remove the visibly affected portion and verify the remainder|Reheat the affected sauce to its normal service temperature|Use a differently labelled tray while retaining the prepared sauce
+a14-4|Record competency training and the total number of incident reports|Review supplier documentation and the annual menu compliance report|Compare monthly meal volume and allergen-related complaint counts
+a15-1|Roll out the route with a target and review at quarterly intervals|Set a new delivery target based on the proposed transit time|Redesign staffing allocation based on the most recent late delivery
+a15-4|Expand to all wards after confirming the lower observed rate|Continue the pilot until the late deliveries reach zero|Use staff satisfaction as the primary criterion for further expansion
+a16-1|Provide classroom nutrition education and distribute sample menus|Publicise school-level prevalence to encourage local behaviour change|Provide targeted counselling to the pupils with reported missed lunches
+a16-4|Survey programme participants and compare their answers at follow-up|Compare the intervention schools with historical regional statistics|Collect pupil experiences and post-programme dietary measurements
+a17-3|Age is likely a mediator; estimate the total effect from the adjusted value|The adjusted model establishes a small causal association|The adjusted result indicates the crude estimate lacked statistical precision
+a18-1|Draft the programme using prior evidence and schedule a final approval meeting|Consult a sample of health-service attendees to determine willingness to participate|Prepare the funding proposal around existing external service resources
+a18-2|Begin collecting de-identified information for later agreement|Have the funding body determine disclosure and access arrangements|Use consent procedures from a previous mainstream health programme
+a18-4|Treat low demand as evidence for a smaller fixed programme|Prioritise the original recruitment campaign in the next cycle|Shift the project to services already recording high attendance
+a19-2|Exclude the study with the largest confidence interval|Pool only studies showing the same effect direction|Base applicability on the overall pooled estimate and precision
+a19-4|Recommend based on statistical significance and the pooled magnitude|Avoid implementation until a homogeneous pooled estimate is obtained|Apply the pooled reduction directly to individual risk decisions
+a20-2|Total uptake and average price reduction across all participating households|Store-level sales by food category across the intervention period|Programme participation among households contacted during recruitment
+a20-3|Prioritise food prices as the indicator of overall access improvement|Add education about food purchasing to the existing programme|Revise the target population to households with adequate food storage
+a20-4|Measure store sales and household uptake at the final funded event|Review training attendance, meeting frequency and final expenditure|Estimate total food deliveries during the phase of external funding
+a22-1|Treat low total calcium as biochemical hypocalcaemia|Infer adequate skeletal calcium stores from the ionised value|Interpret both low albumin and calcium as dietary calcium depletion
+a24-1|Quantify fat consumption and compare with estimated energy needs|Review blood glucose trends and previous carbohydrate intake|Review circulating lipid concentration and estimated fat intake
+a25-1|Track change in weight using the same calibrated scale|Calculate a serial age-adjusted weight-for-height index|Compare changes in BMI at each inpatient assessment
+a27-1|Use a fixed low daily vitamin K target set from current intake|Distribute higher-vitamin K foods on alternating days to average intake|Defer the proposed dietary change until anticoagulation therapy ends
+a28-1|Patient-reported adherence to the agreed meal pattern|Number of nutrition consultations attended over the interval|Daily energy prescription documented during each review
+a31-1|Evidence of agreement with a validated reference method|Evidence of predictive validity for future disease outcomes|Evidence of accurate measurement of mean absolute intake
+a32-1|Accept after confirming the product is generally consistent with guidelines|Disclose the arrangement to clients when reviewing the product|Make the company's product the default option on relevant handouts
+b01-1|Daily beverage record, oedema history and interdialytic changes|Usual potassium from produce, bowel pattern and medications|Estimated pre-dialysis protein intake and renal function trajectory
+b01-2|Replace protein-rich meals with lower-phosphate carbohydrate-based meals|Prioritise a standard phosphate restriction list before assessing meal routines|Address excess interdialytic weight gain through fluid and sodium changes
+b01-3|Mean pre-dialysis weight across the last three sessions|Weight on a non-dialysis day using the patient's household scale|Mean difference between pre- and post-dialysis weight each week
+b03-1|Arrange routine outpatient review based on the present BMI|Begin intake assessment and refer after completion of a food diary|Use the exercise record to establish the urgency of referral
+b03-2|Start with calculated weight goals and a detailed calorie prescription|Explore dietary adherence framed around weight and exercise targets|Assign a structured self-monitoring plan centred on daily body weight
+b03-3|Current BMI can provide the necessary estimate of metabolic risk|Present electrolyte concentrations can exclude later metabolic changes|Appetite and reported activity indicate a safe rate of advancement
+b03-4|Weight trend, daily calorie estimates and exercise expenditure|Adherence to the eating plan, weight and recorded exercise duration|Number of feared foods, meal attendance and body weight
+b04-1|Analyse average daily energy and total carbohydrate consumption|Assess distribution of iron and folate across the breakfast period|Investigate dietary contributors to fasting glucose before meal excursions
+b04-2|Transfer breakfast carbohydrate allowance to later meals|Trial a reduced total daily carbohydrate target before breakfast changes|Prioritise overall energy reduction to minimise post-meal excursions
+b04-3|Progressively reduce the prescribed breakfast carbohydrate allowance|Extend the dietary trial and defer review until the next scheduled visit|Shift review to mean glucose rather than the repeated meal-related pattern
+b04-4|Reduction in total measured daily carbohydrate and meal size|Maternal weight change and estimated compliance with meal plan|Frequency of completed logs and percentage of meals planned
+b05-1|Increase usual drinking-water provision and record oral intake|Begin a prescribed low-fat diet while recording stool frequency|Complete anthropometric assessment and estimate weight-maintenance needs
+b05-2|Preoperative bowel anatomy, baseline weight and original diagnosis|Usual dietary fibre and current frequency of solid-food meals|Current BMI, prescribed energy target and recent appetite history
+b05-3|Osmolality can be determined by the total fluid volume consumed|Higher volumes of low-solute fluid consistently reduce output|Fluid absorption depends principally on pancreatic enzyme availability
+b05-4|Daily scale weight and total volume of all beverages|Number of replacement drinks consumed and body mass index|Serum albumin and reported thirst at the next consultation
+b06-1|Start by investigating iron availability as a common cause of anaemia|Await the pending ferritin and reassess both deficiencies at routine follow-up|Increase usual energy intake and review whether symptoms persist
+b06-2|Current anthropometry is a sensitive indicator of absorption risk|Protein intake predicts adequacy of most postoperative micronutrients|Macrocytosis distinguishes B12-related disease from mixed deficiencies
+b06-3|Body composition, energy expenditure and activity level|Usual fruit intake, dietary fibre and bowel consistency|Sodium intake, low-sodium product use and fluid provision
+b07-1|Increase fortified snacks to address previously reduced intake|Monitor weight at home until the next planned nutrition review|Provide stricter fluid advice and reassess symptoms during follow-up
+b07-2|Current BMI and documented pre-admission usual weight|Average four-day weight change and calculated energy needs|Dietary sodium and estimated beverage intake from a recall
+b07-3|Prioritise a lower weight target based on admission body mass|Liberalise sodium provision to improve the palatability of food|Prescribe standard fluid restriction based on body mass
+b07-4|Scale weight and frequency of documented prescribed meals|Measured weight reduction and reduction in dietary sodium|Estimated sodium intake and achieved prescribed dietary restrictions
+b08-1|Review supplemental zinc and antioxidant provision before meal support|Adjust carbohydrate distribution to optimise calculated macronutrient ratio|Review nutrition once wound treatment has been fully established
+b08-2|Protein provision is the principal independent predictor of wound closure|Inflammation is the most direct marker of nutrient-related healing response|Current weight is a reliable indicator of nutrient-related healing capacity
+b08-4|Protein target, prescription, and number of supplements delivered|Weekly wound dimensions and dressings used by the care team|Serum albumin, total protein and current BMI at regular review
+b09-1|Review additional fermentable food groups and select further substitutions|Investigate a single food intolerance through a symptom diary|Estimate total dietary fibre and compare with population recommendations
+b09-2|Continue the broad restriction for a longer observation period|Reintroduce the excluded food groups together using a fixed menu|Use nutritionally complete substitutes instead of testing food tolerance
+b09-3|Classify a food trigger based on the most recent exposure|Investigate immune-mediated reactions primarily from symptom timing|Assign the entire excluded food group as an implicated exposure
+b09-4|Number of meals following the elimination phase requirements|Frequency of reported symptoms and the number of avoided foods|Weight trajectory and daily total calorie consumption
+b10-1|Three larger meals with longer intervals to conserve preparation time|Low-energy high-volume meals to improve overall diet quality|Freshly cooked meals with a greater variety of recipes
+b10-2|Energy intake is the principal cause independent of disease burden|Carbohydrate oxidation is the predominant explanation for breathlessness|Stable oxygen saturation indicates adequate physiological nutrition status
+b10-3|A pulmonary rehabilitation information pack and detailed food records|A personalised nutrient target and standard self-monitoring diary|An extended session on food label interpretation and cooking skills
+b10-4|Body weight trajectory and estimated energy expenditure|Calculated energy and protein requirements at follow-up|Number of recommended meals and recipes prepared per week
+b11-3|Separate strict exposure limits at each department's handover|Core temperatures immediately before and immediately after transport|A product appearance and temperature check at the buffet
+b11-4|Review the number of forms completed across catering shifts|Collect staff-reported estimates of average handling durations|Compare buffet feedback, final service temperatures and production volume
+b12-4|Average purchasing price and proportion of stock returned|Total number of snacks prepared and average utilisation rate|Change in invoice cost and frequency of stock replenishment
+b13-2|Add final ward-based checking to detect variable production outcomes|Test a sample of each day's production and average the results|Adjust portion volume and provide additional texture education at service
+b13-4|Repeat observations during the busiest two production periods|Review trays associated with recent complaints and incidents|Collect photographs of a representative sample of prepared trays
+b14-2|The new product has demonstrated population-level preference superiority|The tasting result supports a higher nutrient-density specification|A change is justified by preference despite unmeasured yield costs
+b14-3|Cost per purchased kilogram after adjusting for carton size|Cost per nominal serve based on the supplier's packaging|Cost per planned serving using standard recipe yield estimates
+b14-4|Supplier statements, number of deliveries and the negotiated invoice price|Purchasing-team preference, storage space and expected order volume|Tasting preference, branding and previous menu acceptance
+b15-1|Use the last approved electronic specification while seeking clarification|Use the product alongside a milk-free beverage and monitor tolerance|Reserve the product until procurement updates the generic cereal description
+b15-3|The approved supplier's previous cereal specification|The electronic menu description of the standard cereal serving|The standard recipe nutrient analysis and patient meal code
+b15-4|Review cereal purchases and reported allergy incident counts|Check completion of staff training and supplier approval records|Measure breakfast tray acceptance and number of substituted products
+b16-2|The scheduling adaptation can be attributed the full observed increase|The broader referral policy likely accounts for the entire increase|The change in eligibility makes even descriptive rates incomparable
+b16-3|Satisfaction and meal-related outcomes among flexible-time attendees|Monthly referral counts and number of alternative appointment slots|Final clinic expenditure and annual referral numbers
+b17-4|Recommend based on the favourable point estimate|Restrict guideline evaluation to trials achieving statistical significance|Combine results using average reported significance levels across studies
+b18-1|Translate standard materials and expand clinic advertising|Offer further education designed by the existing clinical team|Reduce unused appointment slots and target existing regular attendees
+b18-2|Use a familiar family member for the clinical discussion|Use written translation software for consent and clinical history|Use simplified English and ask the client to sign understanding
+b18-3|Total attendance, mean wait time and interpreter bookings|Number of translated letters and clinic sessions provided|Total referrals from the community organisation each quarter
+b18-4|Increase exposure to the translated materials as the main strategy|Evaluate attendance as the sole outcome of the language adaptation|Target future design meetings to people who successfully attended
+b20-4|Choose M based principally on its favourable average cost per outcome|Choose L based principally on the lower total budget required|Assess the incremental ratio using individual household satisfaction
+b23-1|Improved albumin establishes the intended response to protein provision|The stable dietary intake indicates stable metabolic stress|Normalising albumin indicates restoration of lean tissue mass
+b24-1|Total dietary protein grams and estimated calorie requirements|Weight trajectory and total food variety recorded at each appointment|Daily carbohydrate intake and frequency of specialist visits
+b28-1|Complete postoperative risk assessment based on actual intake|Plan nutrition review after surgical tolerance has been established|Adjust preoperative fasting and dietary intake according to weight history
+b29-1|Apply the measured offset and continue routine production monitoring|Increase the number of readings to improve measurement consistency|Compare product temperatures against the refrigerator display
+b30-1|Use 19 as the standing order based on previous consumption|Set order levels using average returns as the reserve allowance|Maintain order volume and improve return-stock management procedures
+b31-1|Transport withdrawal mainly affects the estimate's statistical precision|A completer analysis isolates the intervention's causal effect|Attendance documentation makes the sample representative of eligible participants

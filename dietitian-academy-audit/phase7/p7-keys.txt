@@ -1,0 +1,79 @@
+a01-2|Target potassium sources, coordinate medication review, preserve intake
+a01-3|Possible tissue loss: assess hydration and intake
+a02-1|Enteral feeding after appropriate tube access is confirmed
+a03-1|Iron restriction with possible mixed absolute and inflammatory causes
+a03-3|Intake, tolerance, intestinal activity and losses
+a04-3|Glucose, activity, insulin and carbohydrate timing
+a05-1|Estimated dry weight using fluid history and clinical measures
+a05-2|Small, frequent nutrient-dense meals tailored to tolerance
+a05-4|Serial handgrip strength and measured intake
+a06-1|Escalate swallowing symptoms for team reassessment
+a06-2|Fortify suitable puree, then verify its prescribed texture
+a07-1|Growth trajectory, feeding skills, intake and family history
+a07-2|Assess feeding barriers and arrange appropriate referral
+a07-4|Serial growth, intake, feeding skills and family burden
+a08-1|Weight trajectory, reduced intake and physical findings
+a09-3|Label reading, cross-contact prevention and suitable substitutions
+a09-4|Dietary review, clinical monitoring and nutritional status
+a10-1|Coordinate symptom relief and adapt oral intake to tolerance
+a10-2|Reduced intake and inflammation-related metabolic changes may coexist
+a11-1|First-stage cooling failed despite reaching the final temperature
+a11-4|Repeated core traces and documented deviation closure
+a12-4|Acceptance, supply, labour and handling controls
+a13-4|Representative repeat audits with the same denominator and definitions
+a14-2|Ingredient and allergen verification during product change control
+a14-4|Observed segregation, product checks and traceability testing
+a16-2|Proportion of schools delivering the agreed model
+a16-4|Comparable schools, consistent sampling and pre/post measures
+a18-1|Agree governance and priorities with the community-controlled partner
+a18-4|Explore barriers collaboratively before revising implementation
+a19-2|Investigate study differences and risk of bias
+a19-4|Assess certainty, relevance, harms and feasibility
+a20-2|Access and uptake by transport and household constraints
+a20-4|Monitor access and local capacity after funding ends
+a22-1|Reduced protein binding may explain the low total calcium
+a25-1|Serial physical and functional findings with hydration review
+a28-1|Percentage of requirements consumed over specified days
+a31-1|Evidence of repeatability rather than established validity
+a32-1|Manage the conflict and maintain independent evidence-based advice
+b01-1|Meal pattern, binder timing, phosphate sources and adequacy
+b01-2|Target additives and binder use while protecting intake
+b01-3|Comparable post-dialysis weights with fluid and functional review
+b03-1|Prompt medical assessment despite the current BMI
+b03-3|Prolonged restriction can confer metabolic risk at any size
+b03-4|Medical stability, nutritional adequacy and psychological function
+b04-2|Negotiate breakfast substitutions and reassess intake and glucose
+b04-4|Target glucose patterns with adequate intake and wellbeing
+b05-1|Prompt assessment of fluid, electrolytes, output and intake
+b05-2|Remaining anatomy, output, oral tolerance and biochemical trends
+b05-4|Urine and gastrointestinal output with symptoms and electrolytes
+b06-1|Escalate possible B12 deficiency and assess wider micronutrient risks
+b06-2|Altered anatomy and adherence can affect absorption and supply
+b06-3|Supplement history, dietary pattern and postoperative monitoring
+b06-4|Review symptoms, laboratory trends and supplement adherence
+b07-2|Intake, function, physical findings and fluid trajectory
+b07-3|Support adequate tolerated nutrition within the cardiac plan
+b08-1|Improve tolerated nutrient density and reassess actual intake
+b08-4|Intake, tolerance, wound trajectory and nutritional function
+b09-2|Structured reintroduction with symptom monitoring and support
+b09-4|Symptoms, tolerated variety, adequacy and quality of life
+b10-4|Intake, weight and function with symptoms and feasibility
+b12-4|Suitable snack access and actual change in nutritional intake
+b13-4|Representative observations across recipes, shifts and diet levels
+b14-2|Observed preference favours the new product, with sampling uncertainty
+b14-3|Cost per usable cooked portion accounting for losses
+b14-4|Specifications, continuity and validated preparation controls
+b15-2|Supplier change not reconciled with current ingredient data
+b15-3|Current allergen specification tied to product and meal order
+b15-4|Representative label checks and observed order reconciliation
+b16-2|Both scheduling and altered referral composition may contribute
+b16-3|Comparable clinics and attendance within stable eligibility groups
+b17-2|Clinically important difference, precision, harms and applicability
+b18-1|Co-design accessible language and service arrangements
+b18-3|Attendance and barriers by language and transport need
+b20-4|Equity, affordability, uncertainty and unmeasured effects
+b23-1|Inflammation may affect albumin independently of food intake
+b24-1|Phenylalanine trends, medical food intake, growth and adequacy
+b25-1|Explore adaptive equipment with occupational therapy
+b29-1|Correct or replace the instrument and verify calibration
+b30-1|Review actual use against variable patient requirements

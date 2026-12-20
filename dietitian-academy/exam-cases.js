@@ -27,7 +27,7 @@ function examPanel(){
  const missed=[...last].filter(x=>!x[1]).length;
  return p('<div class="eyebrow">EXTENDED MATCHING · 30 CASOS</div><h2>Escolha a melhor resposta</h2><p>Quatro decisões por caso. As cinco alternativas mantêm a ordem dentro do caso e podem ser reutilizadas. Cada item vale um ponto. Situações e dados fictícios.</p>'+bar(last.size*100/120)+'<p>'+last.size+'/120 questões diferentes respondidas · '+missed+' com erro na última resposta</p>'+
  b('Treino guiado · 12 questões','emtrain:short','primary block')+(missed?b('Refazer erros · '+missed,'emerrors','block'):'')+
- '<details><summary>Simulados cronometrados</summary><p>A correção aparece ao final. O simulado completo usa 40 itens de cada área para praticar associação e ritmo. A prova oficial inclui também outros formatos. A divisão é didática.</p>'+
+ '<details><summary>Treino legado cronometrado · 5 opções</summary><p>A correção aparece ao final. O simulado completo usa 40 itens de cada área para praticar associação e ritmo. A prova oficial inclui também outros formatos. A divisão é didática.</p>'+
  [['short','12 questões · 15 min'],['mix','60 questões · 75 min'],['all','120 questões · 150 min'],...Object.entries(examGroups).map(([k,n])=>[k,n+' · 40 questões · 50 min'])].map(([k,n])=>b(n,'emmock:'+k,'block')).join('')+'</details>'+
  Object.entries(examGroups).map(([g,n])=>'<details><summary>'+n+'</summary>'+examCases.filter(c=>c.id.startsWith(g)).map(c=>b(c.id+' · '+c.title+' · '+c.questions.filter(q=>last.has(q.id)).length+'/4','case:'+c.id,'block')).join('')+'</details>').join('')+
  '<small>As respostas integram a prática regular e ficam fora do histórico dos nivelamentos.</small>')
