@@ -134,10 +134,10 @@ function delayedCard6(){
  return p('<h3>O que ficou depois de 48 horas?</h3><p>Últimos 28 dias · uma família por módulo, mesmo quando mudam os números.</p><p>Erros na primeira tentativa · '+d.missed+'<br>Reavaliados após 48 h · '+d.retested+'<br>Acertos recuperados · '+(d.retested?d.recovered+' de '+d.retested:'aguardando nova tentativa')+'<br>Acertos mantidos · '+(d.kept?d.stable+' de '+d.kept:'aguardando nova tentativa')+'</p><small>A comparação usa a primeira resposta do período e a última após pelo menos 48 h. A repetição pode refletir memória do item. Não estima sua nota oficial nem prova o efeito do Coach.</small>'+(d.due.length?b('Revisar agora · '+Math.min(12,d.due.length)+' famílias','six:delayed','primary block'):'<p>Nenhuma revisão de 48 h pendente neste modo.</p>'))
 }
 function sixPanel(){
- return p('<div class="eyebrow">Fase 6 · preparação avançada</div><h3>Aplicar sem consultar</h3><p>120 questões novas · 6 casos em equipe · revisão após 48 h</p>'+b('Abrir Fase 6','six:home','primary block')+b('Validação científica V6.2','six:science62','block'))
+ return p('<div class="eyebrow">Fase 6 · preparação avançada</div><h3>Aplicar sem consultar</h3><p>120 questões novas · 6 casos em equipe · revisão após 48 h</p>'+b('Abrir Fase 6','six:home','primary block')+b('Validação científica V6.3','six:science62','block')+b('Validação individual','six:ind63','block')+b('Gerar PDF de estudo','six:print63','block'))
 }
 function lesson6(id){
- return p(b('Ficha de validação científica','six:science62chapter:'+id,'block'))+p('<div class="eyebrow">Fase 6 · '+e(id.toUpperCase())+'</div><h3>'+e(chapters6[id][0])+'</h3>'+b('Resolver antes de ler','six:one:'+id,'block')+b('Ler a explicação','jump24:'+id+'-'+DIRL_TEXTBOOKS[id].sections.findIndex(x=>x[0].endsWith(chapters6[id][0])),'block')+refsPage6(id)+(notes61[id]?p('<h3>Double check V6.1</h3>'+b('Ler revisão focal','jump24:'+id+'-'+(DIRL_TEXTBOOKS[id].sections.length-1),'block')+b('Resolver questão auditada','six:auditquestion:'+id,'block')):''))
+ return p(b('Ficha de validação científica','six:science62chapter:'+id,'block')+b('Revisão individual de afirmações e questões','six:ind63chapter:'+id,'block'))+p('<div class="eyebrow">Fase 6 · '+e(id.toUpperCase())+'</div><h3>'+e(chapters6[id][0])+'</h3>'+b('Resolver antes de ler','six:one:'+id,'block')+b('Ler a explicação','jump24:'+id+'-'+DIRL_TEXTBOOKS[id].sections.findIndex(x=>x[0].endsWith(chapters6[id][0])),'block')+refsPage6(id)+(notes61[id]?p('<h3>Double check V6.1</h3>'+b('Ler revisão focal','jump24:'+id+'-'+(DIRL_TEXTBOOKS[id].sections.length-1),'block')+b('Resolver questão auditada','six:auditquestion:'+id,'block')):''))
 }
 function refsPage6(id){
  const extra=moreSources6[id]
@@ -204,6 +204,10 @@ function sixAction(v){
  if(op==='oral61')return oral61()
  if(op==='audit61')return auditPage61()
  if(op==='science62')return sci62page()
+ if(op==='ind63')return ind63Page()
+ if(op==='ind63chapter')return ind63Chapter(arg)
+ if(op==='print63')return print63Page()
+ if(op==='print63open')return print63Open(arg)
  if(op==='science62chapter')return sci62chapter(arg)
  if(op==='history61')return history61()
  if(op==='auditquestion')return start([QQ['audit61-'+arg]],'Practice')
