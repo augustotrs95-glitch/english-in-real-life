@@ -83,8 +83,9 @@ for(let [x,y] of [[420,350],[595,366],[715,386]]){ellipse(x,y,16,11,vio);for(let
 dots(350,379,32,235,38,'#cbb077',2);break;
 case'placenta':
 rect(65,58,710,365,'#f9d6d4',red,18);rect(65,58,710,50,rose,red,10);
-for(let x of [310,490]){path('M'+(x-50)+' 92 Q'+(x-80)+' 198 '+(x-15)+' 265 Q'+(x+12)+' 320 '+(x+48)+' 254 Q'+(x+80)+' 203 '+(x+50)+' 92 Z',sand,gold,4);tube('M'+(x-24)+' 101 Q'+(x-48)+' 195 '+x+' 265 Q'+(x+54)+' 195 '+(x+24)+' 101',blue,12,sky)}
-tube('M755 127 L660 127 Q605 127 514 100 L334 100',blue,28,sky);tube('M310 106 Q258 375 660 340 L755 340',red,25,rose);for(let x=120;x<260;x+=45)ellipse(x,200+(x%80),18,11,red);arrow([640,127],[560,122],blue,5);arrow([640,340],[720,340],red,5);break;
+for(let x of [340,510]){path('M'+(x-65)+' 80 Q'+(x-105)+' 194 '+(x-34)+' 265 Q'+(x+12)+' 327 '+(x+58)+' 256 Q'+(x+93)+' 189 '+(x+65)+' 80 Z',sand,gold,4);}
+tube('M755 127 L660 127 Q600 80 540 91 L365 91 M365 91 Q294 136 340 265 M540 91 Q472 151 510 265',blue,15,sky);
+tube('M340 265 Q384 235 371 145 Q372 107 405 108 L575 108 Q600 108 585 181 Q575 245 510 265 M405 108 Q650 51 674 192 L674 340 L755 340',red,15,rose);for(let x=120;x<260;x+=45)ellipse(x,200+(x%80),18,11,red);arrow([640,127],[560,122],blue,5);arrow([640,340],[720,340],red,5);break;
 case'cell':
 ellipse(420,240,300,202,'#e0f3e9',teal,5);ellipse(396,235,106,100,lilac,vio,3);ellipse(396,235,37,35,'#b6a6d8',vio);for(let y=104;y<200;y+=23){path('M175 '+y+' Q245 '+(y-28)+' 326 '+y+' L310 '+(y+7)+' Q245 '+(y-10)+' 185 '+(y+12),null,blue,8);for(let x=185;x<318;x+=19)ellipse(x,y-6,3.5,3.5,ink)}
 for(let y=116;y<207;y+=18)path('M545 '+y+' Q600 '+(y+45)+' 664 '+y,null,gold,10);
@@ -128,14 +129,14 @@ for(let yy of [100,175,250,325,400])line([x,yy],[x2,yy],'#dce5e5',1);arrow([x,y]
 if(p.graph==='cool'){
 for(let [val,yy] of [[60,80],[21,304],[5,396]]){txt(val+'°',84,yy,16,ink);line([110,yy],[770,yy],'#aebbbc',1,[6,5])}
 for(let [t,xx] of [['0 h',123],['2 h',350],['6 h',750]]){line([xx,400],[xx,409],ink);txt(t,xx,435,16,ink)}
-line([350,80],[350,400],slate,1,[6,5]);path('M123 80 Q226 172 307 342 Q326 354 350 355 Q550 388 750 396',null,teal,5);path('M123 80 Q220 149 350 249 Q500 284 750 396',null,red,5);break}
+line([350,80],[350,400],slate,1,[6,5]);path('M123 80 Q235 196 350 304 Q546 363 750 396',null,teal,5);path('M123 80 Q220 149 350 249 Q500 284 750 396',null,red,5);break}
 txt('Magnitude relativa',130,45,16,slate,'left');txt('Tempo →',720,450,16);
 if(p.graph==='fed'){path('M130 250 C200 250 230 107 305 107 S400 151 485 195 S625 250 704 250 L770 250',null,blue,5);path('M130 310 C250 310 272 145 350 154 S420 190 460 220 S560 294 770 300',null,teal,5);path('M130 230 C260 234 310 340 440 327 S560 265 595 252 S710 231 770 230',null,gold,5)}
 if(p.graph==='glucose'){line([185,400],[185,135],slate,2,[5,5]);path('M130 315 L185 315 C245 310 270 235 345 235 S464 285 510 300 S665 315 770 315',null,teal,5);path('M130 315 L185 315 C253 301 286 100 395 100 S541 203 657 220 S727 254 770 280',null,red,5)}
 if(p.graph==='weight'){let d='M155 190 C260 180 331 135 420 165 S610 101 675 106 L770 96 L770 294 L675 277 Q420 250 155 190 Z';path(d,sky);path('M155 190 C260 180 331 135 420 165 S610 101 675 106 L770 96',null,blue,5);path('M155 190 Q420 250 675 277 L770 294',null,teal,5)}
 break
 }
-if(p.flow){for(let [label,x,y,w,h] of p.zones||[]){rect(x,y,w,h,'#e8f1f2',null,18);txt(label,x+12,y+15,13,slate,'left')}
+if(p.flow){if(p.id==='fatty'){path('M423 35 H820 V453 H210 V267 H423 Z','#e8f1f2');txt('MATRIZ MITOCONDRIAL',435,49,13,slate,'left')}else for(let [label,x,y,w,h] of p.zones||[]){rect(x,y,w,h,'#e8f1f2',null,18);txt(label,x+12,p.id==='insulin'&&label.startsWith('CITOPLASMA')?424:y+15,13,slate,'left')}if(p.id==='insulin'){rect(28,138,784,20,'#bdddd3',null,5)}
 let cols=[[sky,blue],[mint,teal],[sand,gold],[lilac,vio],[rose,red],[sky,blue]];
 for(let [i,j,kind] of p.flow){let a=p.labels[i],b=p.labels[j],dx=b.x-a.x,dy=b.y-a.y,l=Math.hypot(dx,dy),start=[a.x+dx*46/l,a.y+dy*46/l],end=[b.x-dx*52/l,b.y-dy*52/l];arrow(start,end,kind==='inhibit'?red:kind==='feedback'?gold:kind==='context'?slate:teal,3,kind);if(kind==='both')arrow(end,start,teal,2)}
 p.labels.forEach((l,i)=>{let [f,s]=cols[i%cols.length];ellipse(l.x,l.y,45,36,f,s,2.5);ellipse(l.x,l.y,34,26,'#ffffff',s,1)});
