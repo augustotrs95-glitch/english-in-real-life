@@ -48,7 +48,7 @@ ellipse(611,245,142,172,lilac,vio,3);for(let i=0;i<28;i++){let t=i*2.4,r=Math.sq
 ellipse(550,145,22,20,mint,teal);ellipse(675,148,22,20,rose,red);
 tube('M495 360 Q480 210 565 213 T615 250 Q676 278 712 120',red,12,'#f3a9a0');txt('Exócrino',220,44);txt('Endócrino',615,44);break;
 case'nephron':
-rect(46,53,750,177,'#e9f3ec',null,10);rect(46,230,750,214,'#e8edf8',null,10);txt('CÓRTEX',65,75,14,slate,'left');txt('MEDULA',65,255,14,slate,'left');
+rect(46,53,750,177,'#e9f3ec',null,10);rect(46,230,750,214,'#e8edf8',null,10);txt('CÓRTEX',380,75,14,slate,'left');txt('MEDULA',65,255,14,slate,'left');
 ellipse(132,125,58,54,sand,gold,4);dots(132,125,24,40,38,red,10);tube('M70 115 L95 116 M152 94 L198 75',red,16,rose);
 tube('M177 145 Q217 156 229 118 Q244 85 270 135 T326 145 T312 195 L312 370 Q312 423 388 423 Q465 423 465 370 L465 178 Q465 110 501 135 T565 135 T620 135 Q665 100 710 146 L710 440',gold,18,'#fff3d5');arrow([312,285],[255,285],blue);arrow([465,320],[522,320],teal);arrow([710,310],[770,310],blue);break;
 case'glomerulus':
