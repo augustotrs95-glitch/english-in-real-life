@@ -89,7 +89,7 @@ function phase7Prep(form){
  (repeat?'<p><b>Atenção:</b> você já teve acesso a esta forma. A próxima tentativa mede desempenho com exposição prévia e será identificada como reaplicação.</p>':'<p>Ao iniciar, esta forma passa a ser considerada exposta. Se entregar incompleta, as omissões ficam registradas.</p>')+
  b('Iniciar agora','seven:start:'+form,'primary block')+b('Cancelar','seven:hub','block')));
 }
-function phase7Start(form){if(S.phase18?.draft||S.phase19?.draft){alert('Finalize a avaliação V18/V19 em andamento.');return;}
+function phase7Start(form){if(S.phase21?.draft){alert('Finalize o Simulado C em andamento.');return;}if(S.phase18?.draft||S.phase19?.draft){alert('Finalize a avaliação V18/V19 em andamento.');return;}
  const s=phase7State();
  if(!phase7ValidState(s)||!PHASE7_BANK[form])return phase7Hub();
  if(s.draft)return phase7Run();
@@ -160,7 +160,7 @@ function phase7Result(id,filter='wrong'){
  const slow=run.items.filter(x=>x.sec>75);
  const list=run.items.map((x,i)=>({x,i,ref:P7_LOOKUP[x.id]})).filter(({x,ref})=>filter==='all'||filter==='wrong'&&x.answer!==ref.q.answer||filter==='flag'&&x.flag||filter==='slow'&&x.sec>75||filter==='high'&&x.conf===3&&x.answer!==ref.q.answer);
  const reviewItem=({x,i,ref:{g,q}})=>p('<details '+(filter==='wrong'&&list.length<=6?'open':'')+'><summary>'+ (x.answer===q.answer?'✓':x.answer===null?'—':'✗')+' '+(i+1)+'. '+e(q.stem)+' <small> · '+phase7Time(x.sec)+'</small></summary><div lang="en-AU">'+(g.stim?'<div class="passage">'+e(g.stim)+'</div>':'')+'<p><b>Sua resposta:</b> '+e(x.answer===null?'Não respondida':q.options[x.answer])+'</p><p style="color:var(--green)"><b>Best answer:</b> '+e(q.options[q.answer])+'</p>'+
- '<h4>Reasoning and comparison</h4><p>'+e(q.why)+'</p><div class="line">'+x.order.map(j=>'<p><b>'+ (j===q.answer?'✓ ':j===x.answer?'✗ ':'')+e(q.options[j])+'</b>'+(q.details?'<br>'+e(q.details[j]):'')+'</p>').join('')+'</div></div>'+
+ '<h4>Reasoning and comparison</h4><p>'+e(q.why)+'</p>'+p20Note(q.id)+'<div class="line">'+x.order.map(j=>'<p><b>'+ (j===q.answer?'✓ ':j===x.answer?'✗ ':'')+e(q.options[j])+'</b>'+(q.details?'<br>'+e(q.details[j]):'')+'</p>').join('')+'</div></div>'+
  '<div class="muted">'+P7_AREA[g.area]+' · '+P7_LEVEL[q.level]+' · confiança '+['não indicada','baixa','média','alta'][x.conf]+'</div>'+b('Revisar capítulo · '+MM[g.mod].title,'lesson:'+g.mod,'block')+
  '<details><summary>Leitura de referência do capítulo</summary>'+([...P7_FOCAL[g.mod]||[],...(DIRL_TEXTBOOKS[g.mod]?.sources||[]).slice(0,3)]).filter((a,j,arr)=>arr.findIndex(b=>b[1]===a[1])===j).map(([t,url])=>'<p>'+link25(url,t)+'</p>').join('')+'<small>Fontes para estudo e pontos focais; não equivalem a certificação externa item a item.</small></details></details>');
  page25(b('← Avaliações','seven:hub','ghost')+'<h1>'+e(phase7Label(run.form))+' · '+result.pct+'%</h1><div class="grid">'+metric('Acertos',result.correct+'/'+result.n)+metric('Em branco',result.omitted)+metric('Tempo total',phase7Time(run.elapsed))+metric('Mediana por item',times.length?Math.round(median)+' s':'—')+'</div>'+
