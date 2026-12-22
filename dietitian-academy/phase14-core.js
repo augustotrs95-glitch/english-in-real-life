@@ -1,5 +1,5 @@
 /* V14: portable backup and merge primitives. No network requests or hidden telemetry. */
-const P14_VERSION='21.0.0',P14_SCHEMA=1,P14_LIMIT=20_000_000,P14_ITER=600_000;
+const P14_VERSION='25.0.0',P14_SCHEMA=1,P14_LIMIT=20_000_000,P14_ITER=600_000;
 const P14Core=(()=>{
 const dict=x=>!!x&&typeof x==='object'&&!Array.isArray(x);
 const clone=x=>JSON.parse(JSON.stringify(x));
@@ -19,6 +19,8 @@ function merge(a,b,prefer='local',catalog={}){
  const note=(path)=>{if(!conflicts.includes(path))conflicts.push(path)};
  const sel=(x,y,path)=>{if(x===undefined)return y===undefined?undefined:clone(y);if(y===undefined)return clone(x);if(equal(x,y))return clone(x);note(path);return clone(prefer==='incoming'?y:x)};
  const eventKey=(path,v)=>{if(!dict(v))return canonical(v);switch(path){
+ case'phase25.runs':return 'p25:'+v.id;
+ case'phase25.reviews':return 'p25-review:'+v.id;
  case'phase21.runs':return 'p21:'+v.id;
  case'phase21.benchmarks':return 'p21-bench:'+v.id;
  case'phase18.runs':return 'p18:'+v.id;
@@ -36,7 +38,7 @@ function merge(a,b,prefer='local',catalog={}){
  default:return canonical(v)}};
  const eventTime=v=>Number(v?.time??v?.finish??v?.t??v?.at??v?.start??Date.parse(v?.date||'')??0)||0;
  const history=(x=[],y=[],path)=>{
- const identified=['phase21.runs','phase21.benchmarks','phase18.runs','phase18.reviews','phase19.runs','phase19.log','phase17.runs','phase16.runs','phase7.runs','phase8.runs','en13.runs','oral11.runs','benchmarks.da','benchmarks.en','attempts'].includes(path);
+ const identified=['phase25.runs','phase25.reviews','phase21.runs','phase21.benchmarks','phase18.runs','phase18.reviews','phase19.runs','phase19.log','phase17.runs','phase16.runs','phase7.runs','phase8.runs','en13.runs','oral11.runs','benchmarks.da','benchmarks.en','attempts'].includes(path);
  let map=new Map(),order=[],counts=new Map();
  for(let source of [x,y]){counts.clear();for(let v of source){const base=eventKey(path,v),n=(counts.get(base)||0)+1;counts.set(base,n);const k=identified?base:base+':occurrence:'+n;if(!map.has(k)){map.set(k,clone(v));order.push(k)}else if(!equal(map.get(k),v))map.set(k,sel(map.get(k),v,path+'[registro]'))}}
  return order.map(k=>map.get(k)).sort((a,b)=>eventTime(a)-eventTime(b))};
@@ -46,7 +48,7 @@ function merge(a,b,prefer='local',catalog={}){
  const max=(x,y,path)=>x===undefined?clone(y):y===undefined?clone(x):typeof x==='number'&&typeof y==='number'?Math.max(x,y):sel(x,y,path);
  const mergeObject=(path,arrs=[],maps=[],special={})=>{let x=a[path],y=b[path];if(!dict(x)||!dict(y)){result[path]=clone(dict(x)?x:y);return}let z={};for(let k of keys(x,y)){let p=path+'.'+k,v;if(arrs.includes(k))v=history(x[k]||[],y[k]||[],p);else if(maps.includes(k))v=combineMap(x[k]||{},y[k]||{},p);else if(special[k])v=special[k](x[k],y[k],p);else v=sel(x[k],y[k],p);if(v!==undefined)z[k]=v}result[path]=z};
  // All root-level keys survive, including unknown future optional fields. Conflicting scalars/drafts use explicit choice.
- const handled=new Set(['attempts','first','studied','done','tasks','drafts','cards','skills','runs6','pacing61','history25','notes6','rubric6','causes25','choices26','visits25','advanced','atlas10','phase21','phase18','phase19','phase17','phase16','phase7','phase8','en13','oral11','benchmarks','coach12','coach','roadmap','externalTests','language','notebooks','pending14','parked14','completed14']);for(let k of keys(a,b)){if(handled.has(k))continue;let v=sel(a[k],b[k],k);if(v!==undefined)result[k]=v}
+ const handled=new Set(['attempts','first','studied','done','tasks','drafts','cards','skills','runs6','pacing61','history25','notes6','rubric6','causes25','choices26','visits25','advanced','atlas10','phase25','phase21','phase18','phase19','phase17','phase16','phase7','phase8','en13','oral11','benchmarks','coach12','coach','roadmap','externalTests','language','notebooks','pending14','parked14','completed14']);for(let k of keys(a,b)){if(handled.has(k))continue;let v=sel(a[k],b[k],k);if(v!==undefined)result[k]=v}
  // Histories are unions: saved scores/denominators are never averaged or regraded.
  result.attempts=history(a.attempts,b.attempts,'attempts');
  result.first=Math.min(a.first||Date.now(),b.first||Date.now());
@@ -59,6 +61,7 @@ function merge(a,b,prefer='local',catalog={}){
  for(let k of ['notes6','rubric6','causes25','choices26','visits25','advanced'])if(dict(a[k])||dict(b[k]))result[k]=combineMap(a[k]||{},b[k]||{},k);
  const chooseRecord=(x,y,path)=>{if(!x||!y)return clone(x||y);let ta=Date.parse(x.date),tb=Date.parse(y.date);return Number.isFinite(ta)&&Number.isFinite(tb)&&ta!==tb?clone(ta>tb?x:y):sel(x,y,path)};
  if(a.atlas10||b.atlas10)mergeObject('atlas10',[],[],{seen:(x,y)=>combineMap(x,y,'atlas10.seen',bool),results:(x,y)=>combineMap(x,y,'atlas10.results',chooseRecord)});
+ if(a.phase25||b.phase25)mergeObject('phase25',['runs','reviews'],[],{read:(x,y)=>combineMap(x,y,'phase25.read',max),maps:(x,y)=>combineMap(x,y,'phase25.maps',max)});
  if(a.phase21||b.phase21)mergeObject('phase21',['runs','benchmarks']);
  if(a.phase18||b.phase18)mergeObject('phase18',['runs','reviews']);
  if(a.phase19||b.phase19)mergeObject('phase19',['runs','log']);
@@ -88,7 +91,7 @@ function merge(a,b,prefer='local',catalog={}){
  result.parked14=[...drafts.values()].sort((x,y)=>y.opened12-x.opened12).slice(0,12);
  if(drafts.size>12)note('paused: additional sessions in preserved backups');
  // A completed assessment must not resurrect a matching draft.
- for(let [k,match] of [['phase21',(r,d)=>r.id===d.id],['phase18',(r,d)=>r.id===d.id],['phase19',(r,d)=>r.id===d.id],['phase17',(r,d)=>r.id===d.id],['phase16',(r,d)=>r.id===d.id],['phase7',(r,d)=>r.id===d.id],['phase8',(r,d)=>r.start===d.start],['en13',(r,d)=>r.start===d.start&&r.start>0]]){let z=result[k];if(z?.draft&&z.runs.some(r=>match(r,z.draft)))z.draft=null}
+ for(let [k,match] of [['phase25',(r,d)=>r.id===d.id],['phase21',(r,d)=>r.id===d.id],['phase18',(r,d)=>r.id===d.id],['phase19',(r,d)=>r.id===d.id],['phase17',(r,d)=>r.id===d.id],['phase16',(r,d)=>r.id===d.id],['phase7',(r,d)=>r.id===d.id],['phase8',(r,d)=>r.start===d.start],['en13',(r,d)=>r.start===d.start&&r.start>0]]){let z=result[k];if(z?.draft&&z.runs.some(r=>match(r,z.draft)))z.draft=null}
  return {data:result,conflicts};
 }
 function csv(rows){return '\uFEFF'+rows.map(row=>row.map(v=>{let s=String(v??'');if(/^[\s]*[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}).join(',')).join('\r\n')}
