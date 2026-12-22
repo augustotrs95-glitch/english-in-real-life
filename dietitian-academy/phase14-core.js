@@ -1,5 +1,5 @@
 /* V14: portable backup and merge primitives. No network requests or hidden telemetry. */
-const P14_VERSION='14.0.0',P14_SCHEMA=1,P14_LIMIT=20_000_000,P14_ITER=600_000;
+const P14_VERSION='15.0.0',P14_SCHEMA=1,P14_LIMIT=20_000_000,P14_ITER=600_000;
 const P14Core=(()=>{
 const dict=x=>!!x&&typeof x==='object'&&!Array.isArray(x);
 const clone=x=>JSON.parse(JSON.stringify(x));
