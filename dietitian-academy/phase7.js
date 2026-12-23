@@ -89,7 +89,7 @@ function phase7Prep(form){
  (repeat?'<p><b>Atenção:</b> você já teve acesso a esta forma. A próxima tentativa mede desempenho com exposição prévia e será identificada como reaplicação.</p>':'<p>Ao iniciar, esta forma passa a ser considerada exposta. Se entregar incompleta, as omissões ficam registradas.</p>')+
  b('Iniciar agora','seven:start:'+form,'primary block')+b('Cancelar','seven:hub','block')));
 }
-function phase7Start(form){if(S.phase30?.draft){alert('Finalize a atividade V30 em andamento.');return false;}if(S.phase30?.draft||S.phase21?.draft){alert('Finalize o Simulado C em andamento.');return;}if(S.phase18?.draft||S.phase19?.draft){alert('Finalize a avaliação V18/V19 em andamento.');return;}
+function phase7Start(form){if(S.phase35?.draft||S.phase30?.draft){alert('Finalize a atividade V30 ou V35 em andamento.');return false;}if(S.phase35?.draft||S.phase30?.draft||S.phase21?.draft){alert('Finalize o Simulado C em andamento.');return;}if(S.phase18?.draft||S.phase19?.draft){alert('Finalize a avaliação V18/V19 em andamento.');return;}
  const s=phase7State();
  if(!phase7ValidState(s)||!PHASE7_BANK[form])return phase7Hub();
  if(s.draft)return phase7Run();

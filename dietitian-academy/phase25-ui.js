@@ -67,7 +67,7 @@ function p25Case(id){let c=p25Get(P25_CASE,id);if(!c)return p25Cases();let s=p25
  p('<h3>Atenção à condição do treino</h3><p>Este caso é original, sem tempo oficial ou nota de aprovação. Não haverá feedback durante as decisões. Uma nova tentativa será identificada como reexposição.</p>'+(s.draft?b('Retomar treino salvo','p25:resume','primary block'):b(prev.length?'Refazer como reexposição':'Iniciar primeira exposição','p25:start:'+id+':case','primary block'))+(last?b('Rever última entrega','p25:result:'+last.id,'block'):'')+(prev.length?b('Transferência independente','p25:x:'+id,'block'):'')
  );p25Top()}
 function p25OtherActive(){return !!(S.phase21?.draft||S.phase18?.draft||S.phase19?.draft||S.phase17?.draft||S.phase16?.draft||S.phase7?.draft||S.en13?.draft||S.phase8?.draft||session||S.pending14)}
-function p25Start(id,kind='case'){
+function p25Start(id,kind='case'){if(S.phase35?.draft)return alert('Finalize o simulado V35 antes de iniciar outra atividade.');
  const c=p25Get(P25_CASE,id),s=p25State();if(!c||!['case','transfer'].includes(kind))return p25Cases();
  if(s.draft)return p25Page();if(p25OtherActive()||!p18CanStart())return alert('Finalize a avaliação ou sessão ativa antes dos casos V25.');
  if(kind==='transfer'&&!s.runs.some(r=>r.caseId===id&&r.kind==='case'))return p25Transfer(id);
